@@ -1,0 +1,22 @@
+---
+title: "What happened, and what's real"
+description: "I work on the difference between what happened and what's real: separating signal from noise in public data, and explaining the difference to whoever has to make the call."
+toc: false
+page-layout: full
+listing:
+  id: articles
+  contents: posts
+  type: default
+  sort: "date desc"
+  categories: numbered
+  filter-ui: [title, description, categories]
+  sort-ui: [date, title]
+  fields: [date, title, description, categories, reading-time]
+  date-format: "MMM D, YYYY"
+  feed: true
+---
+
+## Articles
+
+::: {#articles}
+:::

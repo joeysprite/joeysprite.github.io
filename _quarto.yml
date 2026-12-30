@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
+    - "posts/**/*.ipynb"
+    - "posts/**/*.md"
+
+website:
+  title: "Joe Ferstle"
+  description: "Separating signal from noise in public data."
+  site-url: https://joeysprite.github.io
+  navbar:
+    background: "#fbfbf9"
+    right:
+      - text: Articles
+        href: index.qmd
+      - about.qmd
+      - icon: github
+        href: https://github.com/joeysprite
+        aria-label: GitHub
+  page-footer:
+    left: "Joe Ferstle"
+
+format:
+  html:
+    theme: [cosmo, custom.scss]
+    toc: true
+    code-fold: true
+    code-summary: "Show code"
+    # Keeps the site out of search engines while it is a test.
+    # Delete the next two lines to launch.
+    include-in-header:
+      text: '<meta name="robots" content="noindex">'
+
+# Code runs on your computer, not on GitHub. Results are saved in _freeze/.
+execute:
+  freeze: auto

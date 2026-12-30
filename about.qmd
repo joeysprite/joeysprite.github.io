@@ -1,0 +1,15 @@
+---
+title: "About"
+toc: false
+---
+
+I'm Joe Ferstle. I work on the difference between what happened and what's real: separating signal from noise in public data, and explaining the difference to whoever has to make the call.
+
+## Why so much sports?
+
+Sports data is public, detailed and easy to share, and the scoreboard grades every prediction. The methods are the point. They apply just as well to a pricing test, a marketing offer or a policy change.
+
+## Find me
+
+- [GitHub](https://github.com/joeysprite)
+- [Earlier writing on Medium](https://medium.com/@joeferstle)

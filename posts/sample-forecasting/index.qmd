@@ -1,0 +1,35 @@
+---
+title: "Sample article: forecasting"
+description: "Placeholder that shows how an article and its tags look. Delete before launch."
+date: 2026-12-30
+categories: [Forecasting, Sports Analytics]
+---
+
+This is a placeholder, not an analysis.
+
+::: {.callout-note title="The short version" icon=false}
+**Question.** What are you asking?
+
+**Method.** How did you answer it?
+
+**Finding.** What did you learn, and how sure are you?
+:::
+
+## Why it matters
+
+## Data
+
+## Method
+
+```python
+# Example code block
+print("hello")
+```
+
+## Result
+
+## What I'd do with this
+
+## Code
+
+The full analysis goes in [Sports-Analytics](https://github.com/joeysprite/Sports-Analytics).
