@@ -16,7 +16,7 @@ project:
     - images/*
     - fonts/*
     - home.js
-
+    - home.css
 website:
   title: "Joe Ferstle"
   description: "Separating signal from noise in public data."
