@@ -11,6 +11,7 @@ project:
   resources:
     - idioms/idioms.js
     - idioms/whitepaper.pdf
+    - images/*
 
 website:
   title: "Joe Ferstle"

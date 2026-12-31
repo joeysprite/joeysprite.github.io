@@ -1,0 +1,57 @@
+/* Influences page. Sizes grow and shrink with the window. */
+.inf { --ink:#1d2a30; --soft:#56636a; --teal:#0b6e75; --serif:"Source Serif 4",Georgia,serif; --h:clamp(180px,24vw,270px); color:var(--ink); }
+.inf h1,.inf h2,.inf h3 { font-family:var(--serif); margin:0; border:0; padding:0; opacity:1; color:inherit; }
+.inf h1 { font-size:clamp(2rem,5vw,3.2rem); }
+.inf h2 { font-size:clamp(1.4rem,2.6vw,1.9rem); margin-bottom:1.4rem; }
+.inf h3 { font-size:1.2rem; }
+.inf .lede { font-size:1.2rem; margin:.4rem 0 2rem; max-width:38rem; }
+.inf ul { list-style:none; margin:0; padding:0; }
+.band { padding:clamp(2rem,4vw,3.5rem) clamp(1.2rem,5vw,5rem); }
+.band > * { max-width:1360px; margin-inline:auto; }
+.covers { display:flex; flex-wrap:wrap; gap:1.8rem clamp(1rem,2.4vw,2.2rem); }
+.covers li { width:min-content; }
+.covers img { display:block; height:var(--h); width:auto; max-width:none; border-radius:2px 4px 4px 2px; box-shadow:0 1px 2px rgba(0,0,0,.25),0 10px 22px -8px rgba(0,0,0,.45); }
+.covers b { display:block; margin-top:.8rem; font:600 1rem/1.25 var(--serif); }
+.covers span { display:block; margin-top:.15rem; font-size:.88rem; line-height:1.3; color:var(--soft); }
+.covers .tag { display:inline-block; margin-top:.45rem; font-weight:600; color:var(--teal); }
+.small { --h:clamp(150px,15vw,190px); }
+.shows { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr)); gap:clamp(1.5rem,3vw,3rem); margin-bottom:2.6rem; }
+.shows iframe { display:block; border:0; border-radius:12px; margin-bottom:1rem; }
+.show { display:grid; grid-template-columns:clamp(110px,14vw,190px) 1fr; gap:1.3rem; align-items:start; }
+.show > img,.rot img { display:block; width:100%; aspect-ratio:1; border-radius:8px; }
+.eps li { padding:.55rem 0; border-top:1px solid rgba(29,42,48,.16); line-height:1.35; }
+.eps h3 + ul,.show h3 { margin-bottom:.6rem; }
+.rot { display:grid; grid-template-columns:repeat(4,minmax(0,150px)); gap:clamp(.7rem,2vw,1.5rem); }
+.rot a { display:block; color:inherit; text-decoration:none; font-size:.92rem; line-height:1.3; }
+.rot a:hover,.rot a:focus-visible { text-decoration:underline; }
+.rot img { margin-bottom:.5rem; }
+.inf .sub { margin-bottom:1rem; }
+.credit { font-size:.85rem; color:var(--soft); }
+.tint { background:#e3ecea; }
+.white { background:#fff; }
+/* Version 2: bookshelf */
+.dark { background:#17343a; color:#f4f1e8; --soft:#b9cac9; --teal:#f0c46c; }
+.dark a { color:#f4f1e8; }
+.dark .eps li { border-color:rgba(255,255,255,.2); }
+.shelf { --row:calc(var(--h) + 46px); display:flex; flex-wrap:wrap; column-gap:clamp(.8rem,1.8vw,1.6rem); padding:0 1rem !important;
+  background:repeating-linear-gradient(to bottom,transparent 0,transparent var(--h),#c08a52 var(--h),#8f6035 calc(var(--h) + 12px),rgba(0,0,0,.28) calc(var(--h) + 12px),transparent calc(var(--h) + 24px),transparent var(--row)); }
+.shelf li { height:var(--row); }
+.shelf img { display:block; height:calc(var(--h) - 8px); width:auto; max-width:none; margin-top:8px; border-radius:2px 3px 0 0; box-shadow:4px 0 10px -3px rgba(0,0,0,.6); }
+.mid { --h:clamp(170px,14vw,205px); gap:1.5rem 1.4rem; }
+.pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr)); gap:2rem 3rem; }
+/* Version 3: side panel */
+.inf-split { display:grid; grid-template-columns:minmax(0,1fr); }
+.side { background:#e3ecea; }
+.side .covers { gap:1.5rem; }
+.now { display:grid; gap:1.4rem; margin-bottom:2.6rem !important; }
+.now li { display:grid; grid-template-columns:120px 1fr; gap:1.1rem; align-items:center; }
+.now img { width:120px; height:auto; border-radius:2px 4px 4px 2px; box-shadow:0 10px 22px -8px rgba(0,0,0,.45); }
+.now b { display:block; font:600 1.15rem/1.25 var(--serif); }
+.now span { display:block; color:var(--soft); font-size:.95rem; }
+.now .tag { color:var(--teal); font-weight:600; }
+@media (min-width:1000px) { .inf-split { grid-template-columns:minmax(0,1fr) minmax(330px,27vw); } .covers.big { --h:clamp(200px,17vw,260px); } }
+@media (max-width:480px) { .rot { grid-template-columns:repeat(2,1fr); } }
+/* On wide screens all eight influence books share one row */
+@media (min-width:1200px) { .row8 { --h:min(14.2vw,214px); column-gap:min(1.5vw,23px); } .shelf.row8 { --h:min(13.9vw,214px); } }
+#quarto-content, #quarto-content > main { padding-top:0; margin-top:0; }
+@media (min-width:1000px) { .inf-split .side { padding-inline:2rem; } .side .small { --h:140px; gap:1.4rem 1.2rem; } .side h2 { font-size:1.5rem; } }

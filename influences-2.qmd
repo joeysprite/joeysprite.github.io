@@ -1,0 +1,60 @@
+---
+pagetitle: "Influences"
+description: "The books and podcasts that shaped how I think about data and decisions."
+page-layout: custom
+toc: false
+css: influences.css
+---
+
+```{=html}
+<div class="inf">
+<section class="band dark">
+<h1>Influences</h1>
+<p class="lede">The books and podcasts that shaped how I think about data and decisions.</p>
+<h2>Books</h2>
+<ul class="shelf row8">
+<li title="Upstream, Dan Heath"><img src="https://covers.openlibrary.org/b/id/9302230-L.jpg" width="310" height="475" alt="Upstream, Dan Heath" loading="lazy"></li>
+<li title="The Franchise, Craig Custance"><img src="images/the-franchise.jpg" width="480" height="740" alt="The Franchise, Craig Custance" loading="lazy"></li>
+<li title="Principles, Ray Dalio"><img src="https://covers.openlibrary.org/b/id/8315355-L.jpg" width="333" height="500" alt="Principles, Ray Dalio" loading="lazy"></li>
+<li title="The Model Thinker, Scott E. Page"><img src="https://covers.openlibrary.org/b/id/8827704-L.jpg" width="323" height="500" alt="The Model Thinker, Scott E. Page" loading="lazy"></li>
+<li title="Data Science for Business, Foster Provost and Tom Fawcett"><img src="https://covers.openlibrary.org/b/id/7440864-L.jpg" width="381" height="499" alt="Data Science for Business, Foster Provost and Tom Fawcett" loading="lazy"></li>
+<li title="Money: The True Story of a Made-Up Thing, Jacob Goldstein"><img src="https://covers.openlibrary.org/b/id/10449682-L.jpg" width="267" height="400" alt="Money: The True Story of a Made-Up Thing, Jacob Goldstein" loading="lazy"></li>
+<li title="How to Lead When You’re Not in Charge, Clay Scroggins"><img src="https://covers.openlibrary.org/b/id/11609696-L.jpg" width="293" height="446" alt="How to Lead When You’re Not in Charge, Clay Scroggins" loading="lazy"></li>
+<li title="Managing Customers for Profit, V. Kumar"><img src="https://covers.openlibrary.org/b/id/2322755-L.jpg" width="337" height="500" alt="Managing Customers for Profit, V. Kumar" loading="lazy"></li>
+</ul>
+</section><section class="band ">
+<h2>Podcasts</h2>
+<div class="shows">
+<div class="show"><img src="https://i.scdn.co/image/ab6765630000ba8a77e76ef980ccf6174ff80c42" alt="Odd Lots logo" loading="lazy"><div class="eps"><h3><a href="https://open.spotify.com/show/1te7oSFyRVekxMBJUSethH">Odd Lots</a></h3><ul>
+<li><a href="https://open.spotify.com/episode/4xptfkXtw8fQ8hABnmjTeo">How Economic Complexity Explains Which Countries Become Rich</a></li>
+<li><a href="https://open.spotify.com/episode/3Oh5J9PtG5tl05DPC5cb13">Why Soccer Analytics Works Like Volatility Arbitrage Trading</a></li>
+<li><a href="https://open.spotify.com/episode/0KRmWPX2TkoASPSLrjrAVY">Corporations Learned the Maximum Amount They Can Charge for a Product</a></li>
+<li><a href="https://open.spotify.com/episode/4nuX9iH9TOlGAL720Fue7M">What an LA Bakery Says About the Economy Right Now</a></li>
+</ul></div></div>
+<div class="show"><img src="https://i.scdn.co/image/ab6765630000ba8a9ad158f746c0f755d9ba5299" alt="The Diary Of A CEO logo" loading="lazy"><div class="eps"><h3><a href="https://open.spotify.com/show/7iQXmUT7XGuZSzAMjoNWlX">The Diary Of A CEO</a></h3><ul>
+<li><a href="https://open.spotify.com/episode/0tnYmoHMOgZ9T3Oay1XpAW">Ray Dalio: I Predicted the 2008 Crash, I Know What Comes Next</a></li>
+<li><a href="https://open.spotify.com/episode/4LkTOo2zKeaphGGyuoQKVr">AI roundtable debate: Are We Racing Toward Human Extinction?</a></li>
+</ul></div></div>
+</div><h3 class="sub">In the rotation</h3>
+<ul class="rot">
+<li><a href="https://open.spotify.com/show/0KxdEdeY2Wb3zr28dMlQva"><img src="https://i.scdn.co/image/ab6765630000ba8afed98c4fdc504416141e9409" alt="" loading="lazy">The Journal.</a></li>
+<li><a href="https://open.spotify.com/show/4FYpq3lSeQMAhqNI81O0Cn"><img src="https://i.scdn.co/image/ab6765630000ba8aba50e2aeaa4c75e693ad3617" alt="" loading="lazy">Planet Money</a></li>
+<li><a href="https://open.spotify.com/show/11yAA5VXm0IJeZoKL4Fqah"><img src="https://i.scdn.co/image/ab6765630000ba8ae41108b10ef85e61d1aadfe6" alt="" loading="lazy">Money Stuff</a></li>
+<li><a href="https://open.spotify.com/show/0koYLVG7GsWVak7TdoMxAH"><img src="https://i.scdn.co/image/ab6765630000ba8a7e2829c2ead75c8803d3605b" alt="" loading="lazy">Retail Daily</a></li>
+</ul>
+</section><section class="band dark">
+<div class="pair"><div><h2>Currently reading and listening</h2>
+<ul class="shelf small">
+<li title="Why Firms Succeed, John Kay"><img src="https://covers.openlibrary.org/b/id/6439618-L.jpg" width="375" height="500" alt="Why Firms Succeed, John Kay" loading="lazy"></li>
+<li title="Mostly Harmless Econometrics, Joshua D. Angrist and Jörn-Steffen Pischke"><img src="https://covers.openlibrary.org/b/id/8250685-L.jpg" width="310" height="480" alt="Mostly Harmless Econometrics, Joshua D. Angrist and Jörn-Steffen Pischke" loading="lazy"></li>
+<li title="Why Machines Learn, Anil Ananthaswamy"><img src="https://covers.openlibrary.org/b/id/15139089-L.jpg" width="331" height="500" alt="Why Machines Learn, Anil Ananthaswamy" loading="lazy"></li>
+</ul></div><div><h2>Up next</h2>
+<ul class="shelf small">
+<li title="Causal Inference, Paul R. Rosenbaum"><img src="https://covers.openlibrary.org/b/id/13850042-L.jpg" width="247" height="346" alt="Causal Inference, Paul R. Rosenbaum" loading="lazy"></li>
+<li title="Pricing Lives, W. Kip Viscusi"><img src="https://covers.openlibrary.org/b/id/8835560-L.jpg" width="329" height="500" alt="Pricing Lives, W. Kip Viscusi" loading="lazy"></li>
+<li title="Experimentation Works, Stefan H. Thomke"><img src="https://covers.openlibrary.org/b/id/13837260-L.jpg" width="266" height="400" alt="Experimentation Works, Stefan H. Thomke" loading="lazy"></li>
+<li title="Thinking in Systems, Donella H. Meadows"><img src="https://covers.openlibrary.org/b/id/14420637-L.jpg" width="332" height="500" alt="Thinking in Systems, Donella H. Meadows" loading="lazy"></li>
+</ul></div></div><p class="credit">Book covers from <a href="https://openlibrary.org">Open Library</a>.</p>
+</section>
+</div>
+```

@@ -23,7 +23,7 @@ To change the favorites at the bottom of that page, edit the entry numbers in `i
 
 ## Influences
 
-Edit `influences.qmd` to change books, or copy the podcast block to add a show.
+Edit `influences.qmd` to change books or podcasts; `influences.css` holds the layout. `influences-2.qmd` and `influences-3.qmd` are design options that aren't in the menu. Delete them once one is chosen.
 
 ## Before launch
 
