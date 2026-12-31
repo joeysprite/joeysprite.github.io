@@ -14,6 +14,8 @@ project:
     - idioms/idioms.js
     - idioms/whitepaper.pdf
     - images/*
+    - fonts/*
+    - home.js
 
 website:
   title: "Joe Ferstle"

@@ -25,6 +25,10 @@ To change the favorites at the bottom of that page, edit the entry numbers in `i
 
 Edit `influences.qmd` to change books or podcasts; `influences.css` holds the layout.
 
+## Landing page
+
+`index.qmd` is the page, `home.css` is its layout, and `home.js` adds today's idiom pair and the Average Strength dots. `home-2.qmd` and `home-3.qmd` are design options that aren't in the menu; delete them once one is chosen.
+
 ## Before launch
 
 - Delete the two `sample-*` folders in `causal/` and `sports/hockey/`
