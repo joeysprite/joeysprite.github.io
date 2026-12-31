@@ -9,10 +9,10 @@ css: home.css
 ```{=html}
 <div class="home">
 <div class="hero"><h1>What happened, and what’s real</h1><p class="bio">I work on the difference between what happened and what’s real: separating signal from noise in public data, and explaining the difference to whoever has to make the call.</p></div>
-<div class="duo"><div class="sp dark"><h2>Sports analytics</h2>
-<p class="say">Which results will last, and which were luck? Data-driven explorations, sorted by league.</p><a class="rinkbox" href="/average-strength/"><svg viewBox="-504 -216 1008 432" aria-hidden="true"><line class="rk-b" x1="-125" y1="-211" x2="-125" y2="211"/><line class="rk-b" x1="125" y1="-211" x2="125" y2="211"/><circle class="rk-o" cx="-345" cy="-110" r="75"/><circle class="rk-o" cx="-345" cy="110" r="75"/><circle class="rk-o" cx="345" cy="-110" r="75"/><circle class="rk-o" cx="345" cy="110" r="75"/><circle class="rk-o" r="75"/><line class="rk-r" x1="0" y1="-211" x2="0" y2="211"/><rect class="rk" x="-500" y="-212.5" width="1000" height="425" rx="140"/><g class="dots"></g></svg><div class="cap"><b>Average Strength</b><span>Each dot is an NHL team. Right of the red line, its results beat what its expected goals suggest.</span></div></a><div><a class="go" href="sports/index.html">See all sports</a></div></div>
+<div class="duo"><div class="sp dark"><h2>NHL analytics</h2>
+<p class="say">Which results will last, and which were luck? Data-driven explorations.</p><a class="rinkbox" href="/average-strength/"><svg viewBox="-504 -216 1008 432" aria-hidden="true"><line class="rk-b" x1="-125" y1="-211" x2="-125" y2="211"/><line class="rk-b" x1="125" y1="-211" x2="125" y2="211"/><circle class="rk-o" cx="-345" cy="-110" r="75"/><circle class="rk-o" cx="-345" cy="110" r="75"/><circle class="rk-o" cx="345" cy="-110" r="75"/><circle class="rk-o" cx="345" cy="110" r="75"/><circle class="rk-o" r="75"/><line class="rk-r" x1="0" y1="-211" x2="0" y2="211"/><rect class="rk" x="-500" y="-212.5" width="1000" height="425" rx="140"/><g class="dots"></g></svg><div class="cap"><b>Average Strength</b><span>Each dot is an NHL team. Right of the red line, its results beat what its expected goals suggest.</span></div></a></div>
 <a class="pu" href="idioms/index.html"><div class="pu-in">
-<h2><span class="es">Un puente</span> <span class="it">al giorno</span></h2>
+<h2 lang="es">Un puente al giorno</h2>
 <p class="pu-tag">One expression pair per day. What bridges across, and what trips up learners going from one language to another.</p>
 <p class="pu-lab pu-day" hidden>Today’s pair</p>
 <div class="pu-pair" data-pair hidden></div>

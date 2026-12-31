@@ -27,7 +27,7 @@ Edit `influences.qmd` to change books or podcasts; `influences.css` holds the la
 
 ## Landing page
 
-`index.qmd` is the page, `home.css` is its layout, and `home.js` adds today's idiom pair and the Average Strength dots. `home-2.qmd` and `home-3.qmd` are design options that aren't in the menu; delete them once one is chosen.
+`index.qmd` is the page, `home.css` is its layout, and `home.js` adds today's idiom pair and the Average Strength dots. To add a league, copy the `<div class="sp dark">` block.
 
 ## Before launch
 
