@@ -23,7 +23,7 @@ To change the favorites at the bottom of that page, edit the entry numbers in `i
 
 ## Influences
 
-Edit `influences.qmd` to change books or podcasts; `influences.css` holds the layout. `influences-preview.qmd` is a draft that isn't in the menu.
+Edit `influences.qmd` to change books or podcasts; `influences.css` holds the layout.
 
 ## Before launch
 

@@ -40,8 +40,20 @@
 .mid { --h:clamp(170px,14vw,205px); gap:1.5rem 1.4rem; }
 .pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr)); gap:2rem 3rem; }
 @media (max-width:480px) { .rot { grid-template-columns:repeat(2,1fr); } }
-/* On wide screens all eight influence books share one row */
-@media (min-width:1200px) { .row8 { --h:min(14.2vw,214px); column-gap:min(1.5vw,23px); } .shelf.row8 { --h:min(13.9vw,214px); } }
 #quarto-content, #quarto-content > main { padding-top:0; margin-top:0; }
 .past { margin-top:1.5rem !important; }
-.blank { display:flex; align-items:center; justify-content:center; box-sizing:border-box; height:calc(var(--h) - 8px); width:calc(var(--h)*.65); margin-top:8px; padding:.6rem; border:2px dashed rgba(255,255,255,.4); text-align:center; font-size:.85rem; line-height:1.3; color:#d5dfde; }
+/* A plain cover for books with no image */
+.tile { display:flex; flex-direction:column; justify-content:space-between; box-sizing:border-box; height:calc(var(--h) - 8px); width:calc(var(--h)*.64); margin-top:8px; padding:calc(var(--h)*.07); border-radius:2px 3px 0 0; box-shadow:4px 0 10px -3px rgba(0,0,0,.6); background:#a33b2e; color:#fff; overflow:hidden; }
+.tile b { font:600 calc(var(--h)*.095)/1.15 "Source Serif 4",Georgia,serif; }
+.tile i { font-style:normal; font-size:calc(var(--h)*.062); line-height:1.2; }
+.t1 { background:#2f5d8a; }
+.t2 { background:#6b4a7d; }
+/* Wide screens: fit each group neatly on its shelves */
+@media (min-width:1200px) {
+  .row9 { --h:min(12.6vw,192px); column-gap:min(1.4vw,21px); }
+  .now-next { grid-template-columns:3.1fr 6.9fr; }
+  .now-next .shelf { --h:min(10.8vw,166px); column-gap:min(1vw,15px); padding:0 .8rem !important; }
+  .past-shelf { --h:min(10vw,154px); column-gap:min(.95vw,14px); }
+}
+@media (min-width:1200px) { .now-next { align-items:end; } .now-next h2 { font-size:1.5rem; } }
+@media (max-width:480px) { .shelf.small { --h:140px; } }

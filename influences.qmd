@@ -6,13 +6,15 @@ toc: false
 css: influences.css
 ---
 
+<!-- Each <li> is one book. To add one, copy a line and change the title, author and cover link. -->
+
 ```{=html}
 <div class="inf">
 <section class="band dark">
 <h1>Influences</h1>
 <p class="lede">The books and podcasts that shaped how I think about data and decisions.</p>
 <h2>Books</h2>
-<ul class="shelf row8">
+<ul class="shelf row9">
 <li title="Upstream, Dan Heath"><img src="https://covers.openlibrary.org/b/id/9302230-L.jpg" width="310" height="475" alt="Upstream, Dan Heath" loading="lazy"></li>
 <li title="The Franchise, Craig Custance"><img src="images/the-franchise.jpg" width="480" height="740" alt="The Franchise, Craig Custance" loading="lazy"></li>
 <li title="Principles, Ray Dalio"><img src="https://covers.openlibrary.org/b/id/8315355-L.jpg" width="333" height="500" alt="Principles, Ray Dalio" loading="lazy"></li>
@@ -21,6 +23,7 @@ css: influences.css
 <li title="Money: The True Story of a Made-Up Thing, Jacob Goldstein"><img src="https://covers.openlibrary.org/b/id/10449682-L.jpg" width="267" height="400" alt="Money: The True Story of a Made-Up Thing, Jacob Goldstein" loading="lazy"></li>
 <li title="How to Lead When You’re Not in Charge, Clay Scroggins"><img src="https://covers.openlibrary.org/b/id/11609696-L.jpg" width="293" height="446" alt="How to Lead When You’re Not in Charge, Clay Scroggins" loading="lazy"></li>
 <li title="Managing Customers for Profit, V. Kumar"><img src="https://covers.openlibrary.org/b/id/2322755-L.jpg" width="337" height="500" alt="Managing Customers for Profit, V. Kumar" loading="lazy"></li>
+<li><div class="tile t0"><b>What I Can Do</b><i>Mary K. Hoodhood</i></div></li>
 </ul>
 </section><section class="band tint">
 <h2>Podcasts</h2>
@@ -43,7 +46,7 @@ css: influences.css
 <li><a href="https://open.spotify.com/show/0koYLVG7GsWVak7TdoMxAH"><img src="https://i.scdn.co/image/ab6765630000ba8a7e2829c2ead75c8803d3605b" alt="" loading="lazy">Retail Daily</a></li>
 </ul>
 </section><section class="band dark">
-<div class="pair"><div><h2>Currently reading and listening</h2>
+<div class="pair now-next"><div><h2>Currently reading and listening</h2>
 <ul class="shelf small">
 <li title="Why Firms Succeed, John Kay"><img src="https://covers.openlibrary.org/b/id/6439618-L.jpg" width="375" height="500" alt="Why Firms Succeed, John Kay" loading="lazy"></li>
 <li title="Mostly Harmless Econometrics, Joshua D. Angrist and Jörn-Steffen Pischke"><img src="https://covers.openlibrary.org/b/id/8250685-L.jpg" width="310" height="480" alt="Mostly Harmless Econometrics, Joshua D. Angrist and Jörn-Steffen Pischke" loading="lazy"></li>
@@ -54,7 +57,36 @@ css: influences.css
 <li title="Pricing Lives, W. Kip Viscusi"><img src="https://covers.openlibrary.org/b/id/8835560-L.jpg" width="329" height="500" alt="Pricing Lives, W. Kip Viscusi" loading="lazy"></li>
 <li title="Experimentation Works, Stefan H. Thomke"><img src="https://covers.openlibrary.org/b/id/13837260-L.jpg" width="266" height="400" alt="Experimentation Works, Stefan H. Thomke" loading="lazy"></li>
 <li title="Thinking in Systems, Donella H. Meadows"><img src="https://covers.openlibrary.org/b/id/14420637-L.jpg" width="332" height="500" alt="Thinking in Systems, Donella H. Meadows" loading="lazy"></li>
-</ul></div></div><p class="credit">Book covers from <a href="https://openlibrary.org">Open Library</a>.</p>
+<li title="xGenius, James Tippett"><img src="https://covers.openlibrary.org/b/id/15209783-L.jpg" width="327" height="500" alt="xGenius, James Tippett" loading="lazy"></li>
+<li title="Moneyball, Michael Lewis"><img src="https://covers.openlibrary.org/b/id/467718-L.jpg" width="299" height="475" alt="Moneyball, Michael Lewis" loading="lazy"></li>
+<li title="SPQR, Mary Beard"><img src="https://covers.openlibrary.org/b/id/7390155-L.jpg" width="263" height="400" alt="SPQR, Mary Beard" loading="lazy"></li>
+</ul></div></div><h2 class="past">Past reads</h2>
+<ul class="shelf small past-shelf">
+<li title="Build, Borrow, or Buy, Laurence Capron and Will Mitchell"><img src="https://covers.openlibrary.org/b/id/13867888-L.jpg" width="332" height="500" alt="Build, Borrow, or Buy, Laurence Capron and Will Mitchell" loading="lazy"></li>
+<li title="The Goal, Eliyahu M. Goldratt"><img src="https://covers.openlibrary.org/b/id/7262320-L.jpg" width="341" height="500" alt="The Goal, Eliyahu M. Goldratt" loading="lazy"></li>
+<li title="Sapiens, Yuval Noah Harari"><img src="https://covers.openlibrary.org/b/id/8634250-L.jpg" width="326" height="500" alt="Sapiens, Yuval Noah Harari" loading="lazy"></li>
+<li title="Everything Is Predictable, Tom Chivers"><img src="https://covers.openlibrary.org/b/id/14831101-L.jpg" width="325" height="500" alt="Everything Is Predictable, Tom Chivers" loading="lazy"></li>
+<li title="The Rationalist’s Guide to the Galaxy, Tom Chivers"><img src="https://covers.openlibrary.org/b/id/14689399-L.jpg" width="260" height="400" alt="The Rationalist’s Guide to the Galaxy, Tom Chivers" loading="lazy"></li>
+<li title="Now: The Physics of Time, Richard A. Muller"><img src="https://covers.openlibrary.org/b/id/8876375-L.jpg" width="333" height="500" alt="Now: The Physics of Time, Richard A. Muller" loading="lazy"></li>
+<li title="Good Thinking, David Robert Grimes"><img src="https://covers.openlibrary.org/b/id/10548414-L.jpg" width="344" height="500" alt="Good Thinking, David Robert Grimes" loading="lazy"></li>
+<li title="Empire of AI, Karen Hao"><img src="https://covers.openlibrary.org/b/id/15092439-L.jpg" width="328" height="500" alt="Empire of AI, Karen Hao" loading="lazy"></li>
+<li title="Fooled by Randomness, Nassim Nicholas Taleb"><img src="https://covers.openlibrary.org/b/id/855791-L.jpg" width="315" height="475" alt="Fooled by Randomness, Nassim Nicholas Taleb" loading="lazy"></li>
+<li title="The Black Swan, Nassim Nicholas Taleb"><img src="https://covers.openlibrary.org/b/id/7257696-L.jpg" width="324" height="500" alt="The Black Swan, Nassim Nicholas Taleb" loading="lazy"></li>
+<li title="The Down Goes Brown History of the NHL, Sean McIndoe"><img src="https://covers.openlibrary.org/b/id/8843497-L.jpg" width="334" height="500" alt="The Down Goes Brown History of the NHL, Sean McIndoe" loading="lazy"></li>
+<li title="The Secret Life of Groceries, Benjamin Lorr"><img src="https://covers.openlibrary.org/b/id/10434459-L.jpg" width="331" height="500" alt="The Secret Life of Groceries, Benjamin Lorr" loading="lazy"></li>
+<li title="Grocery, Michael Ruhlman"><img src="https://covers.openlibrary.org/b/id/8839287-L.jpg" width="329" height="500" alt="Grocery, Michael Ruhlman" loading="lazy"></li>
+<li><div class="tile t0"><b>The Bond King</b><i>Mary Childs</i></div></li>
+<li title="Grit, Angela Duckworth"><img src="https://covers.openlibrary.org/b/id/7438753-L.jpg" width="331" height="500" alt="Grit, Angela Duckworth" loading="lazy"></li>
+<li title="Switch, Chip Heath and Dan Heath"><img src="https://covers.openlibrary.org/b/id/6397796-L.jpg" width="375" height="500" alt="Switch, Chip Heath and Dan Heath" loading="lazy"></li>
+<li title="The Racial Contract, Charles W. Mills"><img src="https://covers.openlibrary.org/b/id/564321-L.jpg" width="298" height="475" alt="The Racial Contract, Charles W. Mills" loading="lazy"></li>
+<li title="White Fragility, Robin DiAngelo"><img src="https://covers.openlibrary.org/b/id/8467410-L.jpg" width="333" height="499" alt="White Fragility, Robin DiAngelo" loading="lazy"></li>
+<li title="The Conquistadores and Crypto-Jews of Monterrey, David T. Raphael"><img src="https://covers.openlibrary.org/b/id/5150109-L.jpg" width="128" height="192" alt="The Conquistadores and Crypto-Jews of Monterrey, David T. Raphael" loading="lazy"></li>
+<li><div class="tile t1"><b>Fed Up</b><i>Danielle DiMartino Booth</i></div></li>
+<li title="It’s Better to Be Feared, Seth Wickersham"><img src="https://covers.openlibrary.org/b/id/12289786-L.jpg" width="329" height="500" alt="It’s Better to Be Feared, Seth Wickersham" loading="lazy"></li>
+<li title="Republicans and the Black Vote, Michael K. Fauntroy"><img src="https://covers.openlibrary.org/b/id/856238-L.jpg" width="333" height="500" alt="Republicans and the Black Vote, Michael K. Fauntroy" loading="lazy"></li>
+<li title="Thinking in Bets, Annie Duke"><img src="https://covers.openlibrary.org/b/id/8792782-L.jpg" width="333" height="500" alt="Thinking in Bets, Annie Duke" loading="lazy"></li>
+<li title="Hate Inc., Matt Taibbi"><img src="https://covers.openlibrary.org/b/id/9144904-L.jpg" width="333" height="499" alt="Hate Inc., Matt Taibbi" loading="lazy"></li>
+</ul><p class="credit">Book covers from <a href="https://openlibrary.org">Open Library</a>.</p>
 </section>
 </div>
 ```
