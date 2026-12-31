@@ -25,6 +25,11 @@ h2 { border-bottom: 0; }
   &:hover, &:focus-visible { border-color: $primary; color: $body-color; }
 }
 
+// Link to a companion site, such as Average Strength
+.site-link { max-width: 40rem; margin: 1rem 0 2rem;
+  h3 { margin: 0 0 .5rem; font-size: 1.35rem; color: $primary; }
+}
+
 // Daily idiom: carmine for Spanish, laurel for Italian
 $es: #8c2f39;
 $it: #3d5a45;

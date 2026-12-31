@@ -16,6 +16,13 @@ The first articles are in progress. Code is in the [Sports-Analytics](https://gi
 
 ## Hockey {#hockey-section}
 
+```{=html}
+<a class="section-link site-link" href="/average-strength/">
+  <h3>Average Strength</h3>
+  <p>Which NHL teams have better or worse results than their expected goals suggest? Every team on one rink, updated weekly.</p>
+</a>
+```
+
 ::: {#hockey}
 :::
 
