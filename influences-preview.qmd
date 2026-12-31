@@ -22,19 +22,19 @@ css: influences.css
 <li title="How to Lead When You’re Not in Charge, Clay Scroggins"><img src="https://covers.openlibrary.org/b/id/11609696-L.jpg" width="293" height="446" alt="How to Lead When You’re Not in Charge, Clay Scroggins" loading="lazy"></li>
 <li title="Managing Customers for Profit, V. Kumar"><img src="https://covers.openlibrary.org/b/id/2322755-L.jpg" width="337" height="500" alt="Managing Customers for Profit, V. Kumar" loading="lazy"></li>
 </ul>
-</section><section class="band ">
+</section><section class="band tint">
 <h2>Podcasts</h2>
 <div class="shows">
-<div class="show"><img src="https://i.scdn.co/image/ab6765630000ba8a77e76ef980ccf6174ff80c42" alt="Odd Lots logo" loading="lazy"><div class="eps"><h3><a href="https://open.spotify.com/show/1te7oSFyRVekxMBJUSethH">Odd Lots</a></h3><ul>
+<div class="eps"><iframe title="Odd Lots on Spotify" src="https://open.spotify.com/embed/show/1te7oSFyRVekxMBJUSethH" width="100%" height="232" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><h3>Odd Lots: favorite episodes</h3><ul>
 <li><a href="https://open.spotify.com/episode/4xptfkXtw8fQ8hABnmjTeo">How Economic Complexity Explains Which Countries Become Rich</a></li>
 <li><a href="https://open.spotify.com/episode/3Oh5J9PtG5tl05DPC5cb13">Why Soccer Analytics Works Like Volatility Arbitrage Trading</a></li>
 <li><a href="https://open.spotify.com/episode/0KRmWPX2TkoASPSLrjrAVY">Corporations Learned the Maximum Amount They Can Charge for a Product</a></li>
 <li><a href="https://open.spotify.com/episode/4nuX9iH9TOlGAL720Fue7M">What an LA Bakery Says About the Economy Right Now</a></li>
-</ul></div></div>
-<div class="show"><img src="https://i.scdn.co/image/ab6765630000ba8a9ad158f746c0f755d9ba5299" alt="The Diary Of A CEO logo" loading="lazy"><div class="eps"><h3><a href="https://open.spotify.com/show/7iQXmUT7XGuZSzAMjoNWlX">The Diary Of A CEO</a></h3><ul>
+</ul></div>
+<div class="eps"><iframe title="The Diary Of A CEO on Spotify" src="https://open.spotify.com/embed/show/7iQXmUT7XGuZSzAMjoNWlX" width="100%" height="232" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><h3>The Diary Of A CEO: favorite episodes</h3><ul>
 <li><a href="https://open.spotify.com/episode/0tnYmoHMOgZ9T3Oay1XpAW">Ray Dalio: I Predicted the 2008 Crash, I Know What Comes Next</a></li>
 <li><a href="https://open.spotify.com/episode/4LkTOo2zKeaphGGyuoQKVr">AI roundtable debate: Are We Racing Toward Human Extinction?</a></li>
-</ul></div></div>
+</ul></div>
 </div><h3 class="sub">In the rotation</h3>
 <ul class="rot">
 <li><a href="https://open.spotify.com/show/0KxdEdeY2Wb3zr28dMlQva"><img src="https://i.scdn.co/image/ab6765630000ba8afed98c4fdc504416141e9409" alt="" loading="lazy">The Journal.</a></li>
@@ -54,7 +54,15 @@ css: influences.css
 <li title="Pricing Lives, W. Kip Viscusi"><img src="https://covers.openlibrary.org/b/id/8835560-L.jpg" width="329" height="500" alt="Pricing Lives, W. Kip Viscusi" loading="lazy"></li>
 <li title="Experimentation Works, Stefan H. Thomke"><img src="https://covers.openlibrary.org/b/id/13837260-L.jpg" width="266" height="400" alt="Experimentation Works, Stefan H. Thomke" loading="lazy"></li>
 <li title="Thinking in Systems, Donella H. Meadows"><img src="https://covers.openlibrary.org/b/id/14420637-L.jpg" width="332" height="500" alt="Thinking in Systems, Donella H. Meadows" loading="lazy"></li>
-</ul></div></div><p class="credit">Book covers from <a href="https://openlibrary.org">Open Library</a>.</p>
+</ul></div></div><h2 class="past">Past reads</h2>
+<ul class="shelf small">
+<li><div class="blank">Your book here</div></li>
+<li><div class="blank">Your book here</div></li>
+<li><div class="blank">Your book here</div></li>
+<li><div class="blank">Your book here</div></li>
+<li><div class="blank">Your book here</div></li>
+<li><div class="blank">Your book here</div></li>
+</ul><p class="credit">Book covers from <a href="https://openlibrary.org">Open Library</a>.</p>
 </section>
 </div>
 ```

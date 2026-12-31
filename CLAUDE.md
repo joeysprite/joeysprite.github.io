@@ -7,3 +7,4 @@
 - Analysis code lives in the `Sports-Analytics` and `CausalInference` repos; articles link to it.
 - Public or simulated data only. Nothing from work.
 - Run `quarto render` before committing. If code ran, commit `_freeze/` too; the GitHub build has no Python or R packages.
+- The causal section is hidden until Joe has employer sign-off. Don't publish it, link to it or add it to the menu until he says so.

@@ -7,10 +7,6 @@ page-layout: full
 
 ```{=html}
 <div class="sections">
-  <a class="section-link" href="causal/index.html">
-    <h2>Causal inference &amp; economics</h2>
-    <p>Did it work, for whom, and how sure can we be? Experiments, policy changes and pricing.</p>
-  </a>
   <a class="section-link" href="sports/index.html">
     <h2>Sports analytics</h2>
     <p>Which results will last, and which were luck? Sorted by sport, starting with hockey.</p>

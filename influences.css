@@ -29,7 +29,7 @@
 .credit { font-size:.85rem; color:var(--soft); }
 .tint { background:#e3ecea; }
 .white { background:#fff; }
-/* Version 2: bookshelf */
+/* Bookshelf */
 .dark { background:#17343a; color:#f4f1e8; --soft:#b9cac9; --teal:#f0c46c; }
 .dark a { color:#f4f1e8; }
 .dark .eps li { border-color:rgba(255,255,255,.2); }
@@ -39,19 +39,9 @@
 .shelf img { display:block; height:calc(var(--h) - 8px); width:auto; max-width:none; margin-top:8px; border-radius:2px 3px 0 0; box-shadow:4px 0 10px -3px rgba(0,0,0,.6); }
 .mid { --h:clamp(170px,14vw,205px); gap:1.5rem 1.4rem; }
 .pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr)); gap:2rem 3rem; }
-/* Version 3: side panel */
-.inf-split { display:grid; grid-template-columns:minmax(0,1fr); }
-.side { background:#e3ecea; }
-.side .covers { gap:1.5rem; }
-.now { display:grid; gap:1.4rem; margin-bottom:2.6rem !important; }
-.now li { display:grid; grid-template-columns:120px 1fr; gap:1.1rem; align-items:center; }
-.now img { width:120px; height:auto; border-radius:2px 4px 4px 2px; box-shadow:0 10px 22px -8px rgba(0,0,0,.45); }
-.now b { display:block; font:600 1.15rem/1.25 var(--serif); }
-.now span { display:block; color:var(--soft); font-size:.95rem; }
-.now .tag { color:var(--teal); font-weight:600; }
-@media (min-width:1000px) { .inf-split { grid-template-columns:minmax(0,1fr) minmax(330px,27vw); } .covers.big { --h:clamp(200px,17vw,260px); } }
 @media (max-width:480px) { .rot { grid-template-columns:repeat(2,1fr); } }
 /* On wide screens all eight influence books share one row */
 @media (min-width:1200px) { .row8 { --h:min(14.2vw,214px); column-gap:min(1.5vw,23px); } .shelf.row8 { --h:min(13.9vw,214px); } }
 #quarto-content, #quarto-content > main { padding-top:0; margin-top:0; }
-@media (min-width:1000px) { .inf-split .side { padding-inline:2rem; } .side .small { --h:140px; gap:1.4rem 1.2rem; } .side h2 { font-size:1.5rem; } }
+.past { margin-top:1.5rem !important; }
+.blank { display:flex; align-items:center; justify-content:center; box-sizing:border-box; height:calc(var(--h) - 8px); width:calc(var(--h)*.65); margin-top:8px; padding:.6rem; border:2px dashed rgba(255,255,255,.4); text-align:center; font-size:.85rem; line-height:1.3; color:#d5dfde; }

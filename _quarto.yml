@@ -3,11 +3,13 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
-    - "causal/**/*.qmd"
-    - "causal/**/*.ipynb"
     - "sports/**/*.qmd"
     - "sports/**/*.ipynb"
     - "idioms/*.qmd"
+    # The causal section is hidden until employer sign-off. To bring it back,
+    # delete the next line, uncomment the menu item below, and restore the
+    # card on the home page (index.qmd).
+    - "!causal/**"
   resources:
     - idioms/idioms.js
     - idioms/whitepaper.pdf
@@ -20,8 +22,8 @@ website:
   navbar:
     background: "#fbfbf9"
     right:
-      - text: "Causal & Economics"
-        href: causal/index.qmd
+      # - text: "Causal & Economics"
+      #   href: causal/index.qmd
       - text: "Sports"
         href: sports/index.qmd
       - text: "Daily Idiom"
