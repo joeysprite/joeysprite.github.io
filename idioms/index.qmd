@@ -13,3 +13,7 @@ toc: false
 ::: {.idiom-about}
 Entries are drafted with AI help. Native speakers approve the expressions in each language, and I edit the notes on how they connect. The [project code](https://github.com/joeysprite/Puente-Al-Giorno) is public.
 :::
+
+::: {.fine-print}
+[Whitepaper: how the entries are made and checked (PDF, July 2026)](whitepaper.pdf)
+:::

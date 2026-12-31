@@ -19,6 +19,8 @@ The site rebuilds every night and reads the day's pair from the [Puente-Al-Giorn
 
 To change the favorites at the bottom of that page, edit the entry numbers in `idioms/favorites.json`.
 
+`idioms/whitepaper.pdf` is a copy of `WHITEPAPER.md` from that repo. It doesn't update by itself.
+
 ## Influences
 
 Edit `influences.qmd` to change books, or copy the podcast block to add a show.

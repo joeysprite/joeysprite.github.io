@@ -6,20 +6,21 @@ toc: false
 
 ## Books
 
-::: {.book-list}
-- [Upstream]{.b-title} [Dan Heath]{.b-author}
-- [The Franchise]{.b-title} [Craig Custance]{.b-author}
-- [Principles]{.b-title} [Ray Dalio]{.b-author}
-- [The Model Thinker]{.b-title} [Scott E. Page]{.b-author}
-- [Data Science for Business]{.b-title} [Foster Provost and Tom Fawcett]{.b-author}
-- [Mostly Harmless Econometrics]{.b-title} [Joshua D. Angrist and Jörn-Steffen Pischke]{.b-author}
-- [Money: The True Story of a Made-Up Thing]{.b-title} [Jacob Goldstein]{.b-author}
-- [How to Lead When You're Not in Charge]{.b-title} [Clay Scroggins]{.b-author}
-:::
+```{=html}
+<ul class="book-list">
+<li><img src="https://covers.openlibrary.org/b/id/9302230-M.jpg" alt="" loading="lazy"><div><span class="b-title">Upstream</span><span class="b-author">Dan Heath</span></div></li>
+<li><span class="no-cover" aria-hidden="true">The Franchise</span><div><span class="b-title">The Franchise</span><span class="b-author">Craig Custance</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/8315355-M.jpg" alt="" loading="lazy"><div><span class="b-title">Principles</span><span class="b-author">Ray Dalio</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/8827704-M.jpg" alt="" loading="lazy"><div><span class="b-title">The Model Thinker</span><span class="b-author">Scott E. Page</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/7440864-M.jpg" alt="" loading="lazy"><div><span class="b-title">Data Science for Business</span><span class="b-author">Foster Provost and Tom Fawcett</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/10449682-M.jpg" alt="" loading="lazy"><div><span class="b-title">Money: The True Story of a Made-Up Thing</span><span class="b-author">Jacob Goldstein</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/11609696-M.jpg" alt="" loading="lazy"><div><span class="b-title">How to Lead When You’re Not in Charge</span><span class="b-author">Clay Scroggins</span></div></li>
+</ul>
+```
 
 ## Podcasts
 
-<!-- To add a podcast, copy the whole block below. The long code in "src" comes
+<!-- To add a podcast, copy a whole block below. The long code in "src" comes
      from the show's Spotify link: open.spotify.com/show/<code> -->
 
 ::: {.podcast}
@@ -32,23 +33,59 @@ toc: false
 
 **Favorite episodes**
 
-My picks are coming soon.
+- [How Economic Complexity Explains Which Countries Become Rich](https://open.spotify.com/episode/4xptfkXtw8fQ8hABnmjTeo)
+- [Why Soccer Analytics Works Like Volatility Arbitrage Trading](https://open.spotify.com/episode/3Oh5J9PtG5tl05DPC5cb13)
+- [Corporations Learned the Maximum Amount They Can Charge for a Product](https://open.spotify.com/episode/0KRmWPX2TkoASPSLrjrAVY)
 :::
 :::
+
+::: {.podcast}
+```{=html}
+<iframe title="The Diary Of A CEO on Spotify" src="https://open.spotify.com/embed/show/7iQXmUT7XGuZSzAMjoNWlX" width="100%" height="232" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+```
+
+::: {.podcast-picks}
+### The Diary Of A CEO
+
+**Favorite episodes**
+
+- [Ray Dalio: I Predicted the 2008 Crash, I Know What Comes Next](https://open.spotify.com/episode/0tnYmoHMOgZ9T3Oay1XpAW)
+- [AI roundtable debate: Are We Racing Toward Human Extinction?](https://open.spotify.com/episode/4LkTOo2zKeaphGGyuoQKVr)
+:::
+:::
+
+### In the rotation
+
+```{=html}
+<div class="rotation">
+<iframe title="The Journal. on Spotify" src="https://open.spotify.com/embed/show/0KxdEdeY2Wb3zr28dMlQva" width="100%" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+<iframe title="Planet Money on Spotify" src="https://open.spotify.com/embed/show/4FYpq3lSeQMAhqNI81O0Cn" width="100%" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+<iframe title="Money Stuff on Spotify" src="https://open.spotify.com/embed/show/11yAA5VXm0IJeZoKL4Fqah" width="100%" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+<iframe title="Retail Daily on Spotify" src="https://open.spotify.com/embed/show/0koYLVG7GsWVak7TdoMxAH" width="100%" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+</div>
+```
 
 ## Currently reading and listening
 
-::: {.book-list}
-- [Why Firms Succeed]{.b-title} [John Kay]{.b-author} [Reading]{.status}
-- [Mostly Harmless Econometrics]{.b-title} [Joshua D. Angrist and Jörn-Steffen Pischke]{.b-author} [Reading]{.status}
-- [Why Machines Learn]{.b-title} [Anil Ananthaswamy]{.b-author} [Listening]{.status}
-:::
+```{=html}
+<ul class="book-list">
+<li><img src="https://covers.openlibrary.org/b/id/6439618-M.jpg" alt="" loading="lazy"><div><span class="b-title">Why Firms Succeed</span><span class="b-author">John Kay</span><span class="status">Reading</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/8250685-M.jpg" alt="" loading="lazy"><div><span class="b-title">Mostly Harmless Econometrics</span><span class="b-author">Joshua D. Angrist and Jörn-Steffen Pischke</span><span class="status">Reading</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/15139089-M.jpg" alt="" loading="lazy"><div><span class="b-title">Why Machines Learn</span><span class="b-author">Anil Ananthaswamy</span><span class="status">Listening</span></div></li>
+</ul>
+```
 
 ## Up next
 
-::: {.book-list}
-- [Causal Inference]{.b-title} [Paul R. Rosenbaum]{.b-author}
-- [Pricing Lives]{.b-title} [W. Kip Viscusi]{.b-author}
-- [Experimentation Works]{.b-title} [Stefan H. Thomke]{.b-author}
-- [Thinking in Systems]{.b-title} [Donella H. Meadows]{.b-author}
+```{=html}
+<ul class="book-list">
+<li><img src="https://covers.openlibrary.org/b/id/13850042-M.jpg" alt="" loading="lazy"><div><span class="b-title">Causal Inference</span><span class="b-author">Paul R. Rosenbaum</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/8835560-M.jpg" alt="" loading="lazy"><div><span class="b-title">Pricing Lives</span><span class="b-author">W. Kip Viscusi</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/13837260-M.jpg" alt="" loading="lazy"><div><span class="b-title">Experimentation Works</span><span class="b-author">Stefan H. Thomke</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/14420637-M.jpg" alt="" loading="lazy"><div><span class="b-title">Thinking in Systems</span><span class="b-author">Donella H. Meadows</span></div></li>
+</ul>
+```
+
+::: {.fine-print}
+Book covers from [Open Library](https://openlibrary.org).
 :::
