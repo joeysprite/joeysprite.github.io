@@ -15,6 +15,7 @@ toc: false
 <li><img src="https://covers.openlibrary.org/b/id/7440864-M.jpg" alt="" loading="lazy"><div><span class="b-title">Data Science for Business</span><span class="b-author">Foster Provost and Tom Fawcett</span></div></li>
 <li><img src="https://covers.openlibrary.org/b/id/10449682-M.jpg" alt="" loading="lazy"><div><span class="b-title">Money: The True Story of a Made-Up Thing</span><span class="b-author">Jacob Goldstein</span></div></li>
 <li><img src="https://covers.openlibrary.org/b/id/11609696-M.jpg" alt="" loading="lazy"><div><span class="b-title">How to Lead When You’re Not in Charge</span><span class="b-author">Clay Scroggins</span></div></li>
+<li><img src="https://covers.openlibrary.org/b/id/2322755-M.jpg" alt="" loading="lazy"><div><span class="b-title">Managing Customers for Profit</span><span class="b-author">V. Kumar</span></div></li>
 </ul>
 ```
 
