@@ -1,0 +1,30 @@
+<script>
+// Turns Quarto's side list of categories into filter pills above the articles.
+document.addEventListener("DOMContentLoaded", () => {
+  const list = document.querySelector(".quarto-listing-category");
+  const listing = document.querySelector(".quarto-listing");
+  if (!list || !listing) return;
+  document.querySelector(".quarto-listing-category-title")?.remove();
+  list.classList.add("tag-pills");
+  list.setAttribute("role", "group");
+  list.setAttribute("aria-label", "Filter articles by topic");
+  listing.before(list);
+  const pills = [...list.querySelectorAll(".category")];
+  const sync = () => {
+    if (!list.querySelector(".active")) pills[0].classList.add("active");
+    pills.forEach((p) => {
+      const on = String(p.classList.contains("active"));
+      if (p.getAttribute("aria-pressed") !== on) p.setAttribute("aria-pressed", on);
+    });
+  };
+  pills.forEach((p) => {
+    p.tabIndex = 0;
+    p.setAttribute("role", "button");
+    p.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); p.click(); }
+    });
+  });
+  new MutationObserver(sync).observe(list, { subtree: true, attributes: true, attributeFilter: ["class"] });
+  sync();
+});
+</script>

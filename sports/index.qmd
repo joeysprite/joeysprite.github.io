@@ -19,10 +19,14 @@ The first articles are in progress. Code is in the [Sports-Analytics](https://gi
 ::: {#hockey}
 :::
 
-## Football
+## NFL
 
 In progress.
 
-## Basketball
+## College basketball
+
+In progress.
+
+## College football
 
 In progress.

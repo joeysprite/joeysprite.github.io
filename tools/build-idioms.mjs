@@ -29,14 +29,20 @@ for (const y of new Set(dates.map((d) => Number(d.slice(0, 4)))))
 
 const side = ({ text, literal, meaning, example, exampleTranslation }) =>
   ({ text, literal, meaning, example, exampleTranslation });
+const entry = (e) => ({ cefr: e.cefr, es: side(e.es), it: side(e.it), bridge: e.bridge.note,
+  es_to_it: e.bridge.interference?.es_to_it ?? null, it_to_es: e.bridge.interference?.it_to_es ?? null });
 const days = {};
 for (const d of dates) {
   const e = byId.get(schedule.get(d));
   if (e?.review?.status !== "approved") { console.error(`no approved entry for ${d}`); continue; }
-  days[d] = { cefr: e.cefr, es: side(e.es), it: side(e.it), bridge: e.bridge.note,
-    es_to_it: e.bridge.interference?.es_to_it ?? null, it_to_es: e.bridge.interference?.it_to_es ?? null };
+  days[d] = entry(e);
 }
 if (!days[day(0)]) { console.error("nothing scheduled for today"); process.exit(1); }
 mkdirSync(dirname(out), { recursive: true });
-writeFileSync(out, JSON.stringify(days));
-console.log(`${Object.keys(days).length} days -> ${out}; today: ${days[day(0)].es.text} / ${days[day(0)].it.text}`);
+
+// Favorites: entry numbers listed in idioms/favorites.json, approved ones only.
+const picks = JSON.parse(readFileSync(new URL("../idioms/favorites.json", import.meta.url), "utf8"));
+const favorites = picks.map((id) => byId.get(id)).filter((e) => e?.review?.status === "approved").map(entry);
+if (favorites.length < picks.length) console.error("some favorites are missing or not approved, so they were left out");
+writeFileSync(out, JSON.stringify({ days, favorites }));
+console.log(`${Object.keys(days).length} days, ${favorites.length} favorites -> ${out}; today: ${days[day(0)].es.text} / ${days[day(0)].it.text}`);

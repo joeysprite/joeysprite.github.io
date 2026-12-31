@@ -55,3 +55,23 @@ $it: #3d5a45;
   &.p-it { border-color: $it; }
 }
 .idiom-about { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #dfe3e1; color: #56636a; font-size: .95rem; }
+
+// Topic filter pills
+.tag-pills { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0;
+  .category { display: inline-flex; align-items: center; gap: .35rem; min-height: 40px; padding: .3rem 1rem !important; margin: 0 !important; background: #fff; border: 1px solid #c9d0cd; border-radius: 999px; cursor: pointer; font-size: 1rem !important; color: $body-color; }
+  .category:hover, .category:focus-visible { border-color: $primary; }
+  .category:focus-visible { outline: 3px solid rgba($primary, .35); outline-offset: 2px; }
+  .category.active { background: $primary; border-color: $primary; color: #fff; font-weight: 600; }
+  .quarto-category-count { color: inherit; }
+}
+
+// Idiom page: back to today, and favorites
+.p-return { text-align: center;
+  button { min-height: 44px; padding: 0 1.1rem; background: $primary; border: 0; border-radius: 4px; color: #fff; }
+}
+[data-puente="full"] { scroll-margin-top: 80px; }
+.p-favs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .75rem;
+  button { text-align: left; padding: .9rem 1rem; background: #fff; border: 1px solid #dfe3e1; border-radius: 6px; }
+  button:hover, button:focus-visible { border-color: $primary; }
+  .p-text { display: block; font-size: 1.1rem; }
+}

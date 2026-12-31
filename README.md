@@ -17,6 +17,8 @@ If an article runs code, render it on your computer first and commit the `_freez
 
 The site rebuilds every night and reads the day's pair from the [Puente-Al-Giorno](https://github.com/joeysprite/Puente-Al-Giorno) schedule. Nothing to do by hand.
 
+To change the favorites at the bottom of that page, edit the entry numbers in `idioms/favorites.json`.
+
 ## Before launch
 
 - Delete the two `sample-*` folders in `causal/` and `sports/hockey/`

@@ -3,6 +3,7 @@ title: "Causal inference & economics"
 description: "Did it work, for whom, and how sure can we be?"
 toc: false
 page-layout: full
+include-after-body: pills.html
 listing:
   id: causal-articles
   contents: "*/index.qmd"
