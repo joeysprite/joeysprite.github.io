@@ -23,7 +23,7 @@ css: influences.css
 <li title="Money: The True Story of a Made-Up Thing, Jacob Goldstein"><img src="https://covers.openlibrary.org/b/id/10449682-L.jpg" width="267" height="400" alt="Money: The True Story of a Made-Up Thing, Jacob Goldstein" loading="lazy"></li>
 <li title="How to Lead When You’re Not in Charge, Clay Scroggins"><img src="https://covers.openlibrary.org/b/id/11609696-L.jpg" width="293" height="446" alt="How to Lead When You’re Not in Charge, Clay Scroggins" loading="lazy"></li>
 <li title="Managing Customers for Profit, V. Kumar"><img src="https://covers.openlibrary.org/b/id/2322755-L.jpg" width="337" height="500" alt="Managing Customers for Profit, V. Kumar" loading="lazy"></li>
-<li><div class="tile t0"><b>What I Can Do</b><i>Mary K. Hoodhood</i></div></li>
+<li title="What I Can Do, Mary K. Hoodhood and Lisa McNeilley"><img src="images/what-i-can-do.jpg" width="480" height="723" alt="What I Can Do, Mary K. Hoodhood and Lisa McNeilley" loading="lazy"></li>
 </ul>
 </section><section class="band tint">
 <h2>Podcasts</h2>
@@ -78,12 +78,12 @@ css: influences.css
 <li title="The Down Goes Brown History of the NHL, Sean McIndoe"><img src="https://covers.openlibrary.org/b/id/8843497-L.jpg" width="334" height="500" alt="The Down Goes Brown History of the NHL, Sean McIndoe" loading="lazy"></li>
 <li title="The Secret Life of Groceries, Benjamin Lorr"><img src="https://covers.openlibrary.org/b/id/10434459-L.jpg" width="331" height="500" alt="The Secret Life of Groceries, Benjamin Lorr" loading="lazy"></li>
 <li title="Grocery, Michael Ruhlman"><img src="https://covers.openlibrary.org/b/id/8839287-L.jpg" width="329" height="500" alt="Grocery, Michael Ruhlman" loading="lazy"></li>
-<li><div class="tile t0"><b>The Bond King</b><i>Mary Childs</i></div></li>
+<li title="The Bond King, Mary Childs"><img src="images/the-bond-king.jpg" width="480" height="730" alt="The Bond King, Mary Childs" loading="lazy"></li>
 <li title="Grit, Angela Duckworth"><img src="https://covers.openlibrary.org/b/id/7438753-L.jpg" width="331" height="500" alt="Grit, Angela Duckworth" loading="lazy"></li>
 <li title="Switch, Chip Heath and Dan Heath"><img src="https://covers.openlibrary.org/b/id/6397796-L.jpg" width="375" height="500" alt="Switch, Chip Heath and Dan Heath" loading="lazy"></li>
 <li title="The Racial Contract, Charles W. Mills"><img src="https://covers.openlibrary.org/b/id/564321-L.jpg" width="298" height="475" alt="The Racial Contract, Charles W. Mills" loading="lazy"></li>
 <li title="White Fragility, Robin DiAngelo"><img src="https://covers.openlibrary.org/b/id/8467410-L.jpg" width="333" height="499" alt="White Fragility, Robin DiAngelo" loading="lazy"></li>
-<li title="The Conquistadores and Crypto-Jews of Monterrey, David T. Raphael"><img src="https://covers.openlibrary.org/b/id/5150109-L.jpg" width="128" height="192" alt="The Conquistadores and Crypto-Jews of Monterrey, David T. Raphael" loading="lazy"></li>
+<li title="The Conquistadores and Crypto-Jews of Monterrey, David T. Raphael"><img src="images/conquistadores.jpg" width="480" height="658" alt="The Conquistadores and Crypto-Jews of Monterrey, David T. Raphael" loading="lazy"></li>
 <li><div class="tile t1"><b>Fed Up</b><i>Danielle DiMartino Booth</i></div></li>
 <li title="It’s Better to Be Feared, Seth Wickersham"><img src="https://covers.openlibrary.org/b/id/12289786-L.jpg" width="329" height="500" alt="It’s Better to Be Feared, Seth Wickersham" loading="lazy"></li>
 <li title="Republicans and the Black Vote, Michael K. Fauntroy"><img src="https://covers.openlibrary.org/b/id/856238-L.jpg" width="333" height="500" alt="Republicans and the Black Vote, Michael K. Fauntroy" loading="lazy"></li>
