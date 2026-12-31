@@ -1,0 +1,28 @@
+---
+title: "Sports analytics"
+description: "Which results will last, and which were luck?"
+toc: true
+listing:
+  - id: hockey
+    contents: "hockey/*/index.qmd"
+    type: default
+    sort: "date desc"
+    categories: false
+    fields: [date, title, description, categories, reading-time]
+    date-format: "MMM D, YYYY"
+---
+
+The first articles are in progress. Code is in the [Sports-Analytics](https://github.com/joeysprite/Sports-Analytics) repository.
+
+## Hockey {#hockey-section}
+
+::: {#hockey}
+:::
+
+## Football
+
+In progress.
+
+## Basketball
+
+In progress.

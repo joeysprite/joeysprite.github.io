@@ -3,9 +3,13 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
-    - "posts/**/*.qmd"
-    - "posts/**/*.ipynb"
-    - "posts/**/*.md"
+    - "causal/**/*.qmd"
+    - "causal/**/*.ipynb"
+    - "sports/**/*.qmd"
+    - "sports/**/*.ipynb"
+    - "idioms/*.qmd"
+  resources:
+    - idioms/idioms.js
 
 website:
   title: "Joe Ferstle"
@@ -14,8 +18,12 @@ website:
   navbar:
     background: "#fbfbf9"
     right:
-      - text: Articles
-        href: index.qmd
+      - text: "Causal & Economics"
+        href: causal/index.qmd
+      - text: "Sports"
+        href: sports/index.qmd
+      - text: "Daily Idiom"
+        href: idioms/index.qmd
       - about.qmd
       - icon: github
         href: https://github.com/joeysprite

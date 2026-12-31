@@ -2,6 +2,7 @@
 title: "Sample article: forecasting"
 description: "Placeholder that shows how an article and its tags look. Delete before launch."
 date: 2026-12-30
+author: "Joe Ferstle"
 categories: [Forecasting, Sports Analytics]
 ---
 

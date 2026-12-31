@@ -2,6 +2,7 @@
 title: "Sample article: causal inference"
 description: "A second placeholder, so the tag filter has something to filter. Delete before launch."
 date: 2026-12-29
+author: "Joe Ferstle"
 categories: [Causal Inference, Experimentation]
 ---
 

@@ -1,0 +1,22 @@
+---
+title: "Causal inference & economics"
+description: "Did it work, for whom, and how sure can we be?"
+toc: false
+page-layout: full
+listing:
+  id: causal-articles
+  contents: "*/index.qmd"
+  type: default
+  sort: "date desc"
+  categories: numbered
+  filter-ui: [title, description, categories]
+  sort-ui: [date, title]
+  fields: [date, title, description, categories, reading-time]
+  date-format: "MMM D, YYYY"
+  feed: true
+---
+
+The first articles are in progress. Code will be in the [CausalInference](https://github.com/joeysprite/CausalInference) repository.
+
+::: {#causal-articles}
+:::

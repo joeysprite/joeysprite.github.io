@@ -1,0 +1,15 @@
+---
+title: "Un puente al giorno"
+description: "One Spanish and one Italian expression a day, and the bridge between them: what carries across, what doesn't, and the mistake it sets up."
+toc: false
+---
+
+```{=html}
+<div data-puente="full"><p>Loading today's pair…</p></div>
+<noscript><p>Today's pair needs JavaScript to load.</p></noscript>
+<script src="idioms.js" defer></script>
+```
+
+::: {.idiom-about}
+Entries are drafted with AI help. Native speakers approve the expressions in each language, and I edit the notes on how they connect. The [project code](https://github.com/joeysprite/Puente-Al-Giorno) is public.
+:::

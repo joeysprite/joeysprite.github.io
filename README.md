@@ -4,7 +4,7 @@ Source for my portfolio site, built with [Quarto](https://quarto.org).
 
 ## Add an article
 
-1. Copy a folder in `posts/` and rename it. The folder name becomes the web address.
+1. Copy a sample folder in `causal/` or `sports/<sport>/` and rename it. The folder name becomes the web address.
 2. Edit `index.qmd`: title, description, date and `categories` (the tags).
 3. Preview with `quarto preview`.
 4. Commit and push to `main`. GitHub rebuilds the site.
@@ -13,7 +13,11 @@ If an article runs code, render it on your computer first and commit the `_freez
 
 **Tags:** Causal Inference, Forecasting, Experimentation, Sports Analytics
 
+## Daily idiom
+
+The site rebuilds every night and reads the day's pair from the [Puente-Al-Giorno](https://github.com/joeysprite/Puente-Al-Giorno) schedule. Nothing to do by hand.
+
 ## Before launch
 
-- Delete the two `posts/sample-*` folders
+- Delete the two `sample-*` folders in `causal/` and `sports/hockey/`
 - Remove the `noindex` lines in `_quarto.yml`
