@@ -51,3 +51,12 @@
 @media (min-width:900px){.duo{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .duo .sp{padding:clamp(1.6rem,3.4vw,3rem) var(--pad)}
 .duo .pu{padding:clamp(1rem,2vw,1.8rem)}
+/* Gray cover with a one-line description, on hover or keyboard focus.
+   Touch screens have no hover, so a tap just opens the card. */
+.rinkbox,.pu-in{position:relative}
+.home .veil{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:1.5rem clamp(1.2rem,4vw,3.5rem);border-radius:inherit;background:rgba(48,51,54,.84);color:#fff;font-size:clamp(1.15rem,1.9vw,1.5rem);line-height:1.4;text-align:center;text-wrap:balance;opacity:0;pointer-events:none;transition:opacity .2s ease}
+.home .rinkbox .veil{font-family:var(--serif)}
+.home .pu .veil{font-family:'Newsreader',Georgia,serif}
+.home a:focus-visible .veil{opacity:1}
+@media (hover:hover){.home a:hover .veil{opacity:1}}
+@media (prefers-reduced-motion:reduce){.home .veil{transition:none}}
