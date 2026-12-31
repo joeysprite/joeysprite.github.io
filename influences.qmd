@@ -63,6 +63,7 @@ css: influences.css
 <li title="xGenius, James Tippett"><img src="https://covers.openlibrary.org/b/id/15209783-L.jpg" width="327" height="500" alt="xGenius, James Tippett" loading="lazy"></li>
 <li title="Moneyball, Michael Lewis"><img src="https://covers.openlibrary.org/b/id/467718-L.jpg" width="299" height="475" alt="Moneyball, Michael Lewis" loading="lazy"></li>
 <li title="SPQR, Mary Beard"><img src="https://covers.openlibrary.org/b/id/7390155-L.jpg" width="263" height="400" alt="SPQR, Mary Beard" loading="lazy"></li>
+<li title="Soccernomics, Simon Kuper and Stefan Szymanski"><img src="https://covers.openlibrary.org/b/id/8552881-L.jpg" width="333" height="500" alt="Soccernomics, Simon Kuper and Stefan Szymanski" loading="lazy"></li>
 </ul></div></div><h2 class="past">Past reads</h2>
 <ul class="shelf small past-shelf">
 <li title="Build, Borrow, or Buy, Laurence Capron and Will Mitchell"><img src="https://covers.openlibrary.org/b/id/13867888-L.jpg" width="332" height="500" alt="Build, Borrow, or Buy, Laurence Capron and Will Mitchell" loading="lazy"></li>

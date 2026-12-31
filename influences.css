@@ -46,8 +46,8 @@
 /* Wide screens: fit each group neatly on its shelves */
 @media (min-width:1200px) {
   .row9 { --h:min(12.6vw,192px); column-gap:min(1.4vw,21px); }
-  .now-next { grid-template-columns:3.1fr 6.9fr; }
-  .now-next .shelf { --h:min(10.8vw,166px); column-gap:min(1vw,15px); padding:0 .8rem !important; }
+  .now-next { grid-template-columns:2.95fr 7.65fr; }
+  .now-next .shelf { --h:min(10.1vw,155px); column-gap:min(1vw,15px); padding:0 .8rem !important; }
   .past-shelf { --h:min(10vw,154px); column-gap:min(.95vw,14px); }
 }
 @media (min-width:1200px) { .now-next { align-items:end; } .now-next h2 { font-size:1.5rem; } }
