@@ -27,24 +27,27 @@ css: influences.css
 </ul>
 </section><section class="band tint">
 <h2>Podcasts</h2>
-<div class="shows">
-<div class="eps"><iframe title="Odd Lots on Spotify" src="https://open.spotify.com/embed/show/1te7oSFyRVekxMBJUSethH" width="100%" height="232" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><h3>Odd Lots: favorite episodes</h3><ul>
+<div class="pods">
+<div class="pod"><a href="https://open.spotify.com/show/1te7oSFyRVekxMBJUSethH"><img src="https://i.scdn.co/image/ab6765630000ba8a77e76ef980ccf6174ff80c42" alt="Odd Lots on Spotify" loading="lazy"></a><h3>Odd Lots</h3>
+<div class="eps"><ul>
 <li><a href="https://open.spotify.com/episode/4xptfkXtw8fQ8hABnmjTeo">How Economic Complexity Explains Which Countries Become Rich</a></li>
 <li><a href="https://open.spotify.com/episode/3Oh5J9PtG5tl05DPC5cb13">Why Soccer Analytics Works Like Volatility Arbitrage Trading</a></li>
 <li><a href="https://open.spotify.com/episode/0KRmWPX2TkoASPSLrjrAVY">Corporations Learned the Maximum Amount They Can Charge for a Product</a></li>
 <li><a href="https://open.spotify.com/episode/4nuX9iH9TOlGAL720Fue7M">What an LA Bakery Says About the Economy Right Now</a></li>
-</ul></div>
-<div class="eps"><iframe title="The Diary Of A CEO on Spotify" src="https://open.spotify.com/embed/show/7iQXmUT7XGuZSzAMjoNWlX" width="100%" height="232" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe><h3>The Diary Of A CEO: favorite episodes</h3><ul>
+</ul></div></div>
+<div class="pod"><a href="https://open.spotify.com/show/7iQXmUT7XGuZSzAMjoNWlX"><img src="https://i.scdn.co/image/ab6765630000ba8a9ad158f746c0f755d9ba5299" alt="The Diary Of A CEO on Spotify" loading="lazy"></a><h3>The Diary Of A CEO</h3>
+<div class="eps"><ul>
 <li><a href="https://open.spotify.com/episode/0tnYmoHMOgZ9T3Oay1XpAW">Ray Dalio: I Predicted the 2008 Crash, I Know What Comes Next</a></li>
 <li><a href="https://open.spotify.com/episode/4LkTOo2zKeaphGGyuoQKVr">AI roundtable debate: Are We Racing Toward Human Extinction?</a></li>
-</ul></div>
-</div><h3 class="sub">In the rotation</h3>
+</ul></div></div>
+<div class="pod-rot"><h3 class="sub">In the rotation</h3>
 <ul class="rot">
 <li><a href="https://open.spotify.com/show/0KxdEdeY2Wb3zr28dMlQva"><img src="https://i.scdn.co/image/ab6765630000ba8afed98c4fdc504416141e9409" alt="" loading="lazy">The Journal.</a></li>
 <li><a href="https://open.spotify.com/show/4FYpq3lSeQMAhqNI81O0Cn"><img src="https://i.scdn.co/image/ab6765630000ba8aba50e2aeaa4c75e693ad3617" alt="" loading="lazy">Planet Money</a></li>
 <li><a href="https://open.spotify.com/show/11yAA5VXm0IJeZoKL4Fqah"><img src="https://i.scdn.co/image/ab6765630000ba8ae41108b10ef85e61d1aadfe6" alt="" loading="lazy">Money Stuff</a></li>
 <li><a href="https://open.spotify.com/show/0koYLVG7GsWVak7TdoMxAH"><img src="https://i.scdn.co/image/ab6765630000ba8a7e2829c2ead75c8803d3605b" alt="" loading="lazy">Retail Daily</a></li>
-</ul>
+</ul></div>
+</div>
 </section><section class="band dark">
 <div class="pair now-next"><div><h2>Currently reading and listening</h2>
 <ul class="shelf small">

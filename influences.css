@@ -15,13 +15,8 @@
 .covers span { display:block; margin-top:.15rem; font-size:.88rem; line-height:1.3; color:var(--soft); }
 .covers .tag { display:inline-block; margin-top:.45rem; font-weight:600; color:var(--teal); }
 .small { --h:clamp(150px,15vw,190px); }
-.shows { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr)); gap:clamp(1.5rem,3vw,3rem); margin-bottom:2.6rem; }
-.shows iframe { display:block; border:0; border-radius:12px; margin-bottom:1rem; }
-.show { display:grid; grid-template-columns:clamp(110px,14vw,190px) 1fr; gap:1.3rem; align-items:start; }
-.show > img,.rot img { display:block; width:100%; aspect-ratio:1; border-radius:8px; }
 .eps li { padding:.55rem 0; border-top:1px solid rgba(29,42,48,.16); line-height:1.35; }
-.eps h3 + ul,.show h3 { margin-bottom:.6rem; }
-.rot { display:grid; grid-template-columns:repeat(4,minmax(0,150px)); gap:clamp(.7rem,2vw,1.5rem); }
+.eps h3 + ul,.rot { display:grid; grid-template-columns:repeat(4,minmax(0,150px)); gap:clamp(.7rem,2vw,1.5rem); }
 .rot a { display:block; color:inherit; text-decoration:none; font-size:.92rem; line-height:1.3; }
 .rot a:hover,.rot a:focus-visible { text-decoration:underline; }
 .rot img { margin-bottom:.5rem; }
@@ -57,3 +52,15 @@
 }
 @media (min-width:1200px) { .now-next { align-items:end; } .now-next h2 { font-size:1.5rem; } }
 @media (max-width:480px) { .shelf.small { --h:140px; } }
+/* Podcasts: cover art side by side, episodes below, rotation alongside when there's room */
+.pods { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2.2rem clamp(1.2rem,3vw,3rem); }
+.pod img { display:block; width:min(100%,280px); aspect-ratio:1; border-radius:10px; box-shadow:0 10px 24px -10px rgba(0,0,0,.45); }
+.pod h3 { margin:1rem 0 .6rem; font-size:1.3rem; }
+.pod-rot { grid-column:1 / -1; }
+@media (min-width:1100px) {
+  .pods { grid-template-columns:1fr 1fr 1fr; }
+  .pod-rot { grid-column:auto; }
+  .pod-rot .rot { grid-template-columns:repeat(2,minmax(0,150px)); gap:1rem 1.2rem; }
+}
+@media (max-width:480px) { .pod h3 { font-size:1.1rem; } .pod .eps { font-size:.95rem; } }
+.rot img { display:block; width:100%; height:auto; aspect-ratio:1; border-radius:8px; }
