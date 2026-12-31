@@ -24,6 +24,8 @@ website:
         href: sports/index.qmd
       - text: "Daily Idiom"
         href: idioms/index.qmd
+      - text: "Influences"
+        href: influences.qmd
       - about.qmd
       - icon: github
         href: https://github.com/joeysprite

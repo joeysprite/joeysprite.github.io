@@ -1,0 +1,54 @@
+---
+title: "Influences"
+description: "The books and podcasts that shaped how I think about data and decisions."
+toc: false
+---
+
+## Books
+
+::: {.book-list}
+- [Upstream]{.b-title} [Dan Heath]{.b-author}
+- [The Franchise]{.b-title} [Craig Custance]{.b-author}
+- [Principles]{.b-title} [Ray Dalio]{.b-author}
+- [The Model Thinker]{.b-title} [Scott E. Page]{.b-author}
+- [Data Science for Business]{.b-title} [Foster Provost and Tom Fawcett]{.b-author}
+- [Mostly Harmless Econometrics]{.b-title} [Joshua D. Angrist and Jörn-Steffen Pischke]{.b-author}
+- [Money: The True Story of a Made-Up Thing]{.b-title} [Jacob Goldstein]{.b-author}
+- [How to Lead When You're Not in Charge]{.b-title} [Clay Scroggins]{.b-author}
+:::
+
+## Podcasts
+
+<!-- To add a podcast, copy the whole block below. The long code in "src" comes
+     from the show's Spotify link: open.spotify.com/show/<code> -->
+
+::: {.podcast}
+```{=html}
+<iframe title="Odd Lots on Spotify" src="https://open.spotify.com/embed/show/1te7oSFyRVekxMBJUSethH" width="100%" height="232" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+```
+
+::: {.podcast-picks}
+### Odd Lots
+
+**Favorite episodes**
+
+My picks are coming soon.
+:::
+:::
+
+## Currently reading and listening
+
+::: {.book-list}
+- [Why Firms Succeed]{.b-title} [John Kay]{.b-author} [Reading]{.status}
+- [Mostly Harmless Econometrics]{.b-title} [Joshua D. Angrist and Jörn-Steffen Pischke]{.b-author} [Reading]{.status}
+- [Why Machines Learn]{.b-title} [Anil Ananthaswamy]{.b-author} [Listening]{.status}
+:::
+
+## Up next
+
+::: {.book-list}
+- [Causal Inference]{.b-title} [Paul R. Rosenbaum]{.b-author}
+- [Pricing Lives]{.b-title} [W. Kip Viscusi]{.b-author}
+- [Experimentation Works]{.b-title} [Stefan H. Thomke]{.b-author}
+- [Thinking in Systems]{.b-title} [Donella H. Meadows]{.b-author}
+:::
