@@ -90,6 +90,7 @@ css: influences.css
 <li title="Republicans and the Black Vote, Michael K. Fauntroy"><img src="https://covers.openlibrary.org/b/id/856238-L.jpg" width="333" height="500" alt="Republicans and the Black Vote, Michael K. Fauntroy" loading="lazy"></li>
 <li title="Thinking in Bets, Annie Duke"><img src="https://covers.openlibrary.org/b/id/8792782-L.jpg" width="333" height="500" alt="Thinking in Bets, Annie Duke" loading="lazy"></li>
 <li title="Hate Inc., Matt Taibbi"><img src="https://covers.openlibrary.org/b/id/9144904-L.jpg" width="333" height="499" alt="Hate Inc., Matt Taibbi" loading="lazy"></li>
+<li title="The Signal and the Noise, Nate Silver"><img src="https://covers.openlibrary.org/b/id/7256893-L.jpg" width="265" height="400" alt="The Signal and the Noise, Nate Silver" loading="lazy"></li>
 </ul><p class="credit">Book covers from <a href="https://openlibrary.org">Open Library</a>.</p>
 </section>
 </div>
