@@ -58,3 +58,9 @@ h2 { border-bottom: 0; }
   iframe { display: block; width: 100%; border: 0; border-radius: 12px; }
 }
 .fine-print { margin-top: 2rem; color: #56636a; font-size: .85rem; }
+
+// Phones: menu and search big enough to tap, and readable article tags
+@media (max-width: 991px) {
+  .navbar-toggler, #quarto-search .aa-DetachedSearchButton { min-width: 44px; min-height: 44px; }
+}
+.quarto-listing .listing-category, .quarto-category { font-size: .8rem !important; }

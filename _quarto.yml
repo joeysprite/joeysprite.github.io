@@ -18,6 +18,9 @@ project:
     - fonts/*
     - home.js
     - home.css
+    - influences.css
+    - influences.js
+    - book-quotes.json
 website:
   title: "Joe Ferstle"
   description: "Separating signal from noise in public data."

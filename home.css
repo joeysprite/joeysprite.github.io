@@ -45,7 +45,7 @@
 .duo .sp{padding:clamp(1.6rem,3.4vw,3rem) var(--pad)}
 .duo .pu{padding:clamp(1rem,2vw,1.8rem)}
 /* Gray cover with a one-line description, on hover or keyboard focus.
-   Touch screens have no hover, so a tap just opens the card. */
+   On touch screens the Puente line shows under its tagline instead; the rink already has a caption. */
 .rinkbox,.pu-in{position:relative}
 .home .veil{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:1.5rem clamp(1.2rem,4vw,3.5rem);border-radius:inherit;background:rgba(48,51,54,.84);color:#fff;font-size:clamp(1.15rem,1.9vw,1.5rem);line-height:1.4;text-align:center;text-wrap:balance;opacity:0;pointer-events:none;transition:opacity .2s ease}
 .home .rinkbox .veil{font-family:var(--serif)}
@@ -53,3 +53,4 @@
 .home a:focus-visible .veil{opacity:1}
 @media (hover:hover){.home a:hover .veil{opacity:1}}
 @media (prefers-reduced-motion:reduce){.home .veil{transition:none}}
+@media (hover:none){.home .rinkbox .veil{display:none}.home .pu .veil{position:static;display:block;order:1;opacity:1;padding:.9rem 0 0;background:none;color:#605d59;font:400 .97rem/1.5 'IBM Plex Sans',system-ui,sans-serif}}

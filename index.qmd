@@ -5,7 +5,7 @@ page-layout: custom
 toc: false
 # Raise the number after ?v= whenever home.css changes, so browsers fetch the new one
 include-in-header:
-  text: '<link rel="stylesheet" href="home.css?v=2">'
+  text: '<link rel="stylesheet" href="home.css?v=3">'
 ---
 
 ```{=html}

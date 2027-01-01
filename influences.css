@@ -51,7 +51,6 @@
   .past-shelf { --h:min(10vw,154px); column-gap:min(.95vw,14px); }
 }
 @media (min-width:1200px) { .now-next { align-items:end; } .now-next h2 { font-size:1.5rem; } }
-@media (max-width:480px) { .shelf.small { --h:140px; } }
 /* Podcasts: cover art side by side, episodes below, rotation alongside when there's room */
 .pods { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2.2rem clamp(1.2rem,3vw,3rem); }
 .pod img { display:block; width:min(100%,280px); aspect-ratio:1; border-radius:10px; box-shadow:0 10px 24px -10px rgba(0,0,0,.45); }
@@ -64,3 +63,26 @@
 }
 @media (max-width:480px) { .pod h3 { font-size:1.1rem; } .pod .eps { font-size:.95rem; } }
 .rot img { display:block; width:100%; height:auto; aspect-ratio:1; border-radius:8px; }
+/* Phones and small tablets: each shelf is one row that swipes, running to the edge so the next book peeks in */
+.shelf li { flex:none; }
+@media (max-width:700px) {
+  .inf { --pad:clamp(1.2rem,5vw,5rem); --h:190px; }
+  .shelf,.shelf.small { --h:190px; flex-wrap:nowrap; column-gap:.9rem; margin-right:calc(-1*var(--pad)) !important; overflow-x:auto; overscroll-behavior-x:contain; scrollbar-width:none; }
+  .shelf.small { --h:165px; }
+  .shelf::-webkit-scrollbar { display:none; }
+  .now-next > div { min-width:0; }
+}
+/* Book quotes: see influences.js */
+.bk { display:block; padding:0; border:0; background:none; color:inherit; font:inherit; text-align:left; cursor:pointer; }
+.bk:focus-visible { outline:3px solid #f0c46c; outline-offset:3px; }
+.bk-tip,.bk-panel { background:#fffdf7; color:var(--ink); }
+.bk-tip { position:fixed; z-index:1000; width:max-content; max-width:min(24rem,calc(100vw - 24px)); padding:1.1rem 1.3rem; border-radius:6px; box-shadow:0 12px 34px rgba(0,0,0,.45); pointer-events:none; }
+.bk-tip[hidden] { display:none; }
+.inf blockquote { margin:0 0 .8rem; padding:0; border:0; color:var(--ink); font:400 1.2rem/1.45 var(--serif); text-wrap:pretty; }
+.inf blockquote::before { content:"“"; } .inf blockquote::after { content:"”"; }
+.inf .bk-title { margin:0; font-weight:600; line-height:1.3; }
+.inf .bk-by { margin:.15rem 0 0; color:#56636a; font-size:.95rem; }
+.bk-panel { position:fixed; inset:auto 0 0; width:100%; max-width:40rem; max-height:80vh; margin:0 auto; padding:.9rem 1.3rem calc(1.6rem + env(safe-area-inset-bottom)); border:0; border-radius:16px 16px 0 0; overflow:auto; }
+.bk-panel::backdrop { background:rgba(10,24,28,.6); }
+.bk-panel blockquote { font-size:1.35rem; }
+.bk-close { display:block; min-height:44px; margin:0 0 .5rem auto; padding:0 1rem; border:1px solid #c9d0cd; border-radius:99px; background:none; color:var(--ink); }

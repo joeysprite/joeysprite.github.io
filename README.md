@@ -25,6 +25,8 @@ To change the favorites at the bottom of that page, edit the entry numbers in `i
 
 Edit `influences.qmd` to change books or podcasts; `influences.css` holds the layout.
 
+Book quotes go in `book-quotes.json`, between the empty quote marks, with the page number or chapter. Nothing shows on the site until the first quote is in; after that every book opens, and one without a quote shows its title and author. A book's name there must match its `title` in `influences.qmd`.
+
 ## Landing page
 
 `index.qmd` is the page, `home.css` is its layout, and `home.js` adds today's idiom pair and the Average Strength dots. To add a league, copy the `<div class="sp dark">` block.

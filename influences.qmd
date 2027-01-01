@@ -3,7 +3,9 @@ pagetitle: "Influences"
 description: "The books and podcasts that shaped how I think about data and decisions."
 page-layout: custom
 toc: false
-css: influences.css
+# Raise the numbers after ?v= whenever influences.css or influences.js changes
+include-in-header:
+  text: '<link rel="stylesheet" href="influences.css?v=2"><script src="influences.js?v=1" defer></script>'
 ---
 
 <!-- Each <li> is one book. To add one, copy a line and change the title, author and cover link. -->
