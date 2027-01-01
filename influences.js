@@ -1,18 +1,27 @@
 // Book quotes. They come from book-quotes.json and stay off until at least one quote is filled in.
 // Computer: click a book with a quote and it comes off the shelf and opens. Phone: tap any book for a panel at the bottom.
+// Each book can hold several quotes; the arrows turn the page.
 // To try it with sample text, add ?preview to the page's address.
 (async () => {
   let quotes;
   try { const r = await fetch("book-quotes.json", { cache: "no-cache" }); if (!r.ok) return; quotes = await r.json(); } catch { return; }
   if (new URLSearchParams(location.search).has("preview"))
-    document.querySelectorAll(".shelf li[title]").forEach((li) => { if (!quotes[li.title]?.quote) quotes[li.title] = { quote: "Sample text only. Your quote from the book will sit here, a sentence or two long.", page: "112" }; });
-  if (!Object.values(quotes).some((q) => q.quote?.trim())) return;
+    document.querySelectorAll(".shelf li[title]").forEach((li) => { if (!quotes[li.title]?.length) quotes[li.title] = [
+      { quote: "Sample text only. Your first quote from the book will sit here, a sentence or two long.", page: "12" },
+      { quote: "Sample text only. Turning the page brings up your second quote.", page: "112" },
+      { quote: "Sample text only. This is a third quote, and you can add as many as you like.", page: "Chapter 9" }]; });
+  if (!Object.values(quotes).some((q) => q.length)) return;
 
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const inside = (name) => {
-    const cut = name.lastIndexOf(", "), q = quotes[name] ?? {};
-    return `${q.quote?.trim() ? `<blockquote>${esc(q.quote.trim())}</blockquote>` : ""}<p class="bk-title">${esc(name.slice(0, cut))}</p>
-      <p class="bk-by">${esc(name.slice(cut + 2))}${q.quote?.trim() && q.page ? `, ${/^\d+$/.test(q.page) ? "page " : ""}${esc(q.page)}` : ""}</p>`;
+  const split = (name) => { const cut = name.lastIndexOf(", "); return [name.slice(0, cut), name.slice(cut + 2)].map(esc); };
+  const words = (q) => q ? `<blockquote>${esc(q.quote.trim())}</blockquote>${q.page ? `<p class="bk-by">${/^\d+$/.test(q.page) ? "Page " : ""}${esc(q.page)}</p>` : ""}` : "";
+  const controls = (n) => `<div class="bk-nav">${n > 1 ? `<button type="button" data-turn="-1" aria-label="Previous quote">←</button><span class="bk-count"></span><button type="button" data-turn="1" aria-label="Next quote">→</button>` : ""}<button type="button" class="bk-close">Close</button></div>`;
+  // Put quote number i on a page and update its arrows and count
+  const fill = (box, list, i) => {
+    box.querySelector(".bk-words").innerHTML = words(list[i]);
+    const count = box.querySelector(".bk-count"); if (!count) return;
+    count.textContent = `${i + 1} of ${list.length}`;
+    box.querySelectorAll("[data-turn]").forEach((b) => b.setAttribute("aria-disabled", !list[i + +b.dataset.turn]));
   };
   const panel = Object.assign(document.createElement("dialog"), { className: "bk-panel" });
   const stage = Object.assign(document.createElement("dialog"), { className: "bk-stage" });
@@ -34,16 +43,32 @@
       el.getAnimations().forEach((a) => a.cancel()); return el.animate(f[k], o).finished;
     })).catch(() => {});
   };
+  const left = () => `<div class="bk-inside"><p class="bk-title">${out.title}</p><p class="bk-by">${out.by}</p></div>`;
+  // Turn one page: a loose leaf carries the old quote over (or brings the earlier one back)
+  const turn = async (step) => {
+    if (!out || out.busy || !out.list[out.i + step]) return;
+    out.busy = true;
+    const page = stage.querySelector(".bk-page"), leaf = document.createElement("div"), next = out.i + step;
+    leaf.className = "bk-leaf"; leaf.inert = true;
+    const face = page.cloneNode(true); leaf.append(face); leaf.insertAdjacentHTML("beforeend", left());
+    if (step > 0) fill(page, out.list, next); else fill(face, out.list, next);
+    page.parentNode.append(leaf);
+    const ends = [{ transform: "rotateY(0deg)" }, { transform: "rotateY(-180deg)" }];
+    await leaf.animate(step > 0 ? ends : ends.reverse(), { duration: calm() ? 1 : 700, easing: "cubic-bezier(.45,0,.25,1)", fill: "both" }).finished.catch(() => {});
+    if (!out) return;
+    if (step < 0) fill(page, out.list, next);
+    leaf.remove(); out.i = next; out.busy = false;
+  };
   const openBook = async (b) => {
     if (out) return;
-    const img = b.querySelector("img"), r = img.getBoundingClientRect(), vw = document.documentElement.clientWidth, name = b.dataset.book, q = quotes[name], cut = name.lastIndexOf(", ");
+    const img = b.querySelector("img"), r = img.getBoundingClientRect(), vw = document.documentElement.clientWidth, name = b.dataset.book, list = quotes[name], [title, by] = split(name);
     const k = Math.min(innerHeight * .74, 560, vw * .46 * r.height / r.width) / r.height, W = r.width * k, H = r.height * k;
-    out = { b, img, W, left: vw / 2, top: (innerHeight - H) / 2, busy: true };
-    const page = q.page ? `${/^\d+$/.test(q.page) ? "Page " : ""}${esc(q.page)}` : "";
+    out = { b, img, list, i: 0, title, by, W, left: vw / 2, top: (innerHeight - H) / 2, busy: true };
     stage.setAttribute("aria-label", name);
     stage.innerHTML = `<div class="bk-book" style="left:${out.left}px;top:${out.top}px;width:${W}px;height:${H}px">
-      <div class="bk-page"><div class="bk-words"><blockquote>${esc(q.quote.trim())}</blockquote>${page ? `<p class="bk-by">${page}</p>` : ""}</div><button type="button" class="bk-close">Close</button></div>
-      <div class="bk-cover"><img src="${esc(img.currentSrc || img.src)}" alt=""><div class="bk-inside"><p class="bk-title">${esc(name.slice(0, cut))}</p><p class="bk-by">${esc(name.slice(cut + 2))}</p></div></div></div>`;
+      <div class="bk-page"><div class="bk-words" aria-live="polite"></div>${controls(list.length)}</div>
+      <div class="bk-cover"><img src="${esc(img.currentSrc || img.src)}" alt="">${left()}</div></div>`;
+    fill(stage.querySelector(".bk-page"), list, 0);
     stage.showModal(); img.style.visibility = "hidden";
     await play("normal"); if (out) out.busy = false;
   };
@@ -54,19 +79,26 @@
   };
   const putBack = () => { if (!out) return; const { b, img } = out; out = null; img.style.visibility = ""; if (stage.open) stage.close(); b.focus({ preventScroll: true }); };
   stage.addEventListener("cancel", (e) => { e.preventDefault(); closeBook(); });
-  stage.onclick = (e) => { if (e.target === stage || e.target.closest("button")) closeBook(); };
+  stage.onclick = (e) => { const t = e.target.closest("[data-turn]");
+    if (t) turn(+t.dataset.turn); else if (e.target === stage || e.target.closest(".bk-close")) closeBook(); };
+  stage.addEventListener("keydown", (e) => { const s = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (s) turn(s); });
   stage.addEventListener("close", putBack);
   addEventListener("resize", putBack);
-  panel.onclick = (e) => { if (e.target === panel || e.target.closest("button")) panel.close(); };
+  // Phone panel
+  let shown = { list: [], i: 0 };
+  const flip = (step) => { if (shown.list[shown.i + step]) fill(panel, shown.list, shown.i += step); };
+  panel.onclick = (e) => { const t = e.target.closest("[data-turn]"); if (t) flip(+t.dataset.turn); else if (e.target === panel || e.target.closest(".bk-close")) panel.close(); };
 
   document.querySelectorAll(".shelf li[title]").forEach((li) => {
     const name = li.title, b = document.createElement("button");
     b.type = "button"; b.className = "bk"; b.dataset.book = name;
-    b.classList.toggle("has-quote", !!quotes[name]?.quote?.trim());
+    b.classList.toggle("has-quote", !!quotes[name]?.length);
     b.append(...li.childNodes); li.append(b);
     b.onclick = () => {
       if (!small()) return b.matches(".has-quote") && openBook(b);
-      panel.innerHTML = `<button type="button" class="bk-close">Close</button>${inside(name)}`;
+      const [title, by] = split(name); shown = { list: quotes[name] ?? [], i: 0 };
+      panel.innerHTML = `<p class="bk-title">${title}</p><p class="bk-by">${by}</p><div class="bk-words" aria-live="polite"></div>${controls(shown.list.length)}`;
+      fill(panel, shown.list, 0);
       panel.setAttribute("aria-label", name);
       panel.showModal();
     };

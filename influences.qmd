@@ -5,7 +5,7 @@ page-layout: custom
 toc: false
 # Raise the numbers after ?v= whenever influences.css or influences.js changes
 include-in-header:
-  text: '<link rel="stylesheet" href="influences.css?v=3"><script src="influences.js?v=2" defer></script>'
+  text: '<link rel="stylesheet" href="influences.css?v=4"><script src="influences.js?v=3" defer></script>'
 ---
 
 <!-- Each <li> is one book. To add one, copy a line and change the title, author and cover link. -->
