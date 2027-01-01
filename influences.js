@@ -35,11 +35,12 @@
     const shelf = `translate(${r.left - left}px,${r.top - top}px) scale(${r.width / W})`, closed = `translate(${-W / 2}px,0) scale(1)`, open = "translate(0,0) scale(1)";
     return { book: [{ transform: shelf, easing: "cubic-bezier(.3,0,.2,1)" }, { transform: closed, offset: .45, easing: "ease-in-out" }, { transform: open }],
       cover: [{ transform: "rotateY(0deg)" }, { transform: "rotateY(0deg)", offset: .42, easing: "cubic-bezier(.45,0,.25,1)" }, { transform: "rotateY(-180deg)" }],
+      shadow: [{ transform: "scaleX(.5)", opacity: 0 }, { transform: "scaleX(.5)", opacity: 1, offset: .35 }, { transform: "scaleX(.5)", opacity: 1, offset: .7 }, { transform: "scaleX(1)", opacity: 1 }],
       shade: [{ background: "rgba(10,24,28,0)" }, { background: "rgba(10,24,28,.72)", offset: .5 }, { background: "rgba(10,24,28,.72)" }] };
   };
   const play = (direction) => {
     const f = frames(), o = { duration: calm() ? 1 : direction === "normal" ? 1250 : 1000, fill: "both", direction };
-    return Promise.all([["book", stage.querySelector(".bk-book")], ["cover", stage.querySelector(".bk-cover")], ["shade", stage]].map(([k, el]) => {
+    return Promise.all([["book", stage.querySelector(".bk-book")], ["cover", stage.querySelector(".bk-cover")], ["shadow", stage.querySelector(".bk-shadow")], ["shade", stage]].map(([k, el]) => {
       el.getAnimations().forEach((a) => a.cancel()); return el.animate(f[k], o).finished;
     })).catch(() => {});
   };
@@ -66,7 +67,7 @@
     out = { b, img, list, i: 0, title, by, W, left: vw / 2, top: (innerHeight - H) / 2, busy: true };
     stage.setAttribute("aria-label", name);
     stage.innerHTML = `<div class="bk-book" style="left:${out.left}px;top:${out.top}px;width:${W}px;height:${H}px">
-      <div class="bk-page"><div class="bk-words" aria-live="polite"></div>${controls(list.length)}</div>
+      <div class="bk-shadow"></div><div class="bk-page"><div class="bk-words" aria-live="polite"></div>${controls(list.length)}</div>
       <div class="bk-cover"><img src="${esc(img.currentSrc || img.src)}" alt="">${left()}</div></div>`;
     fill(stage.querySelector(".bk-page"), list, 0);
     stage.showModal(); img.style.visibility = "hidden";
