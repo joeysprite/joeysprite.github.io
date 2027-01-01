@@ -34,7 +34,7 @@ body{background:#faf6ee}
 .pp .halves{display:grid;grid-template-columns:1fr 1fr}
 .pp .halves > div{min-width:0}
 .pp .halves > div:first-child{border-right:1px solid var(--rule)}
-.pp .bar{padding:.7rem clamp(1.1rem,2.6vw,2rem);font:600 .95rem/1.4 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#faf6ee}
+.pp .bar{text-align:center;padding:.7rem clamp(1.1rem,2.6vw,2rem);font:500 1rem/1.4 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#faf6ee}
 .pp .bar.es{background:var(--es);color:#faf6ee}.pp .bar.it{background:var(--it);color:#faf6ee}
 .pp .in{display:grid;gap:.65rem;padding:clamp(1.1rem,2.2vw,1.7rem) clamp(1.1rem,2.6vw,2rem) clamp(1.3rem,2.6vw,2rem)}
 .pp .ex{margin-top:.4rem}

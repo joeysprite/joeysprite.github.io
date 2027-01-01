@@ -42,7 +42,7 @@
   const pick = (k) => k[0] === "f" ? favorites[+k.slice(1)] : days[k];
 
 
-  let i = last, fav = null;
+  let i = last, fav = favorites?.[location.hash.match(/^#favorite-(\d+)$/)?.[1] - 1] ?? null; // a link ending in #favorite-2 opens the second one
   const draw = () => {
     const e = fav ?? days[upTo[i]], now = !fav && i === last;
     box.innerHTML = `<div class="days"><button type="button" data-go="back" ${i && !fav ? "" : "disabled"}>← Earlier</button>

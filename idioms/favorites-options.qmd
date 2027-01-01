@@ -1,0 +1,60 @@
+---
+pagetitle: "Favorites: three ideas"
+page-layout: custom
+toc: false
+include-in-header:
+  text: '<link rel="stylesheet" href="puente.css?v=3">'
+---
+
+```{=html}
+<style>
+.pp .sec > .lab{margin-bottom:.5rem}
+.pp .sec h2{margin-bottom:1.2rem}
+.pp .sec a{color:inherit;text-decoration:none}
+.pp .sec a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.pp .t{font-family:var(--serif);line-height:1.15;text-wrap:balance}
+.pp .l{font:italic 400 1.05rem/1.35 var(--serif);color:var(--ink3)}
+/* 1: small versions of the day's card */
+.f1{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:1.2rem}
+.f1 a{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;background:#fff;border:1px solid var(--rule)}
+.f1 a:hover{border-color:var(--amber)}
+.pp .f1 .bar{padding:.35rem .5rem;font-size:.8rem}
+.f1 .c{display:grid;align-content:start;gap:.4rem;padding:1.1rem 1.1rem 1.3rem}
+.f1 .c:nth-of-type(1){border-right:1px solid var(--rule)}
+.f1 .t{font-size:1.5rem}
+/* 2: one line per pair, meeting at the middle */
+.f2{border-top:1px solid var(--rule)}
+.f2 a{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--rule)}
+.f2 a:hover{background:#f6efdf}
+.f2 .c{display:grid;align-content:center;gap:.25rem;padding:1.05rem clamp(.8rem,2.4vw,1.8rem)}
+.f2 .c:first-child{text-align:right;border-right:2px solid var(--rule)}
+.f2 .t{font-size:clamp(1.3rem,2.6vw,2rem)}
+/* 3: two-color tiles */
+.f3{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.f3 a{display:grid;grid-template-rows:1fr 1fr;min-height:17rem;color:#faf6ee!important}
+.f3 a:hover{box-shadow:0 0 0 3px var(--amber)}
+.f3 .c{display:grid;place-content:center;padding:1.1rem;text-align:center}
+.f3 .c:first-child{background:var(--es)}.f3 .c:last-child{background:var(--it)}
+.pp .f3 .t{font-size:1.5rem;color:#faf6ee}
+@media (max-width:900px){.f3{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.f3{gap:.7rem}.f3 a{min-height:14rem}.pp .f3 .t{font-size:1.25rem}.f3 .c{padding:.7rem}.f1 .t{font-size:1.3rem}}
+</style>
+<div class="pp">
+<h1>Favorites: three ideas</h1>
+<section class="sec"><p class="lab am">Idea 1: small cards</p><h2>Favorites</h2><div class="f1"></div></section>
+<section class="sec"><p class="lab am">Idea 2: a list that meets in the middle</p><h2>Favorites</h2><div class="f2"></div></section>
+<section class="sec"><p class="lab am">Idea 3: two-color tiles</p><h2>Favorites</h2><div class="f3"></div></section>
+</div>
+<script>
+(async () => {
+  const { favorites } = await (await fetch("entries.json")).json();
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const t = (e, l) => `<span class="t ${l}" lang="${l}">${esc(e[l].text)}</span>`, lit = (e, l) => `<span class="l">“${esc(e[l].literal)}”</span>`;
+  const put = (k, f) => document.querySelector(k).innerHTML = favorites.map((e, i) => `<a href="index.html#favorite-${i + 1}">${f(e)}</a>`).join("");
+  const two = (f) => f("es") + f("it");
+  put(".f1", (e) => `<span class="bar es">Español</span><span class="bar it">Italiano</span>` + two((l) => `<div class="c">${t(e, l)}${lit(e, l)}</div>`));
+  put(".f2", (e) => two((l) => `<div class="c">${t(e, l)}${lit(e, l)}</div>`));
+  put(".f3", (e) => two((l) => `<div class="c">${t(e, l)}</div>`));
+})();
+</script>
+```
