@@ -36,6 +36,7 @@ include-in-header:
 <li><a href="https://open.spotify.com/episode/3Oh5J9PtG5tl05DPC5cb13">Why Soccer Analytics Works Like Volatility Arbitrage Trading</a></li>
 <li><a href="https://open.spotify.com/episode/0KRmWPX2TkoASPSLrjrAVY">Corporations Learned the Maximum Amount They Can Charge for a Product</a></li>
 <li><a href="https://open.spotify.com/episode/4nuX9iH9TOlGAL720Fue7M">What an LA Bakery Says About the Economy Right Now</a></li>
+<li><a href="https://open.spotify.com/episode/5937q2Z69sEdX3kGXCxtBA">David Byrne Explains How Forgotten Ideas Come Back to Life</a></li>
 </ul></div></div>
 <div class="pod"><a href="https://open.spotify.com/show/7iQXmUT7XGuZSzAMjoNWlX"><img src="https://i.scdn.co/image/ab6765630000ba8a9ad158f746c0f755d9ba5299" alt="The Diary Of A CEO on Spotify" loading="lazy"></a><h3>The Diary Of A CEO</h3>
 <div class="eps"><ul>
