@@ -1,6 +1,6 @@
-// Three concepts for the Puente page. Each page says which one it wants: data-concept="a", "b" or "c".
+// Shows the pair for the reader's own date, in the layout of the Puente emails.
 (async () => {
-  const box = document.querySelector("[data-concept]"), kind = box.dataset.concept;
+  const box = document.querySelector("[data-puente]");
   const get = async (u) => { const r = await fetch(u, { cache: "no-cache" }); if (!r.ok) throw 0; return r.json(); };
   let data;
   try { data = await get("entries.json").catch(() => get("https://joeysprite.github.io/idioms/entries.json")); }
@@ -27,33 +27,20 @@
   const CLEAN = "No trap this way: it crosses cleanly.";
   const L = [["es", "Español"], ["it", "Italiano"]];
   const halves = (f) => `<div class="halves">${L.map(([l, name]) => `<div>${f(l, name)}</div>`).join("")}</div>`;
-  const head = (e) => (l, name) => `<p class="lab ${l}">${name}</p><p class="big ${kind === "b" ? "" : l}" lang="${l}">${esc(e[l].text)}</p><p class="lit">“${esc(e[l].literal)}”</p>`;
+  const head = (e) => (l) => `<p class="big ${l}" lang="${l}">${esc(e[l].text)}</p><p class="lit">“${esc(e[l].literal)}”</p>`;
   const means = (e) => (l) => `<p>${esc(e[l].meaning)}</p><p class="ex" lang="${l}">${esc(e[l].example)}</p><p class="tr">${esc(e[l].exampleTranslation)}</p>`;
-  const traps = (e) => halves((l) => l === "es"
-    ? `<p class="lab es">Spanish speakers in Italian</p><p>${esc(e.es_to_it || CLEAN)}</p>`
-    : `<p class="lab it">Italian speakers in Spanish</p><p>${esc(e.it_to_es || CLEAN)}</p>`);
-  const bridge = (e, lab = true) => `<div class="cross">${lab ? '<p class="lab am">El puente · Il ponte</p>' : ""}<p class="note">${esc(e.bridge)}</p></div>`;
-  const whole = (e) => `<div class="card">${halves((l, m) => head(e)(l, m) + means(e)(l))}${bridge(e)}${traps(e)}</div><p class="lvl lab">Level ${esc(e.cefr)}</p>`;
+  const trap = (l, dir, who, text) => `<div class="trap ${l}"><p class="lab">${dir} <span>${who}</span></p><p>${esc(text || CLEAN)}</p></div>`;
+  const whole = (e) => `<div class="card">
+    ${halves((l, name) => `<p class="bar ${l}" lang="${l}">${name}</p><div class="in">${head(e)(l)}${means(e)(l)}</div>`)}
+    <section class="cross"><h2 class="lab am">El puente · Il ponte</h2><p class="note">${esc(e.bridge)}</p></section>
+    <section class="traps"><h2 class="lab am">La trampa · La trappola</h2><div>
+      ${trap("es", "ES → IT", "Spanish speakers in Italian", e.es_to_it)}
+      ${trap("it", "IT → ES", "Italian speakers in Spanish", e.it_to_es)}</div></section>
+  </div><p class="lvl lab">Level ${esc(e.cefr)}</p>`;
   const mini = (e, key, top = "") => `<button type="button" class="mini" data-open="${key}">${top ? `<span class="lab">${top}</span>` : ""}<span class="w es" lang="es">${esc(e.es.text)}</span><span class="w it" lang="it">${esc(e.it.text)}</span></button>`;
   const favs = favorites?.length ? `<section class="sec"><h2>Favorites</h2><div class="grid">${favorites.map((f, i) => mini(f, "f" + i)).join("")}</div></section>` : "";
   const pick = (k) => k[0] === "f" ? favorites[+k.slice(1)] : days[k];
 
-  if (kind === "c") {
-    const e = days[upTo[last]], past = upTo.slice(0, last).reverse();
-    box.innerHTML = `<p class="date" style="margin:2rem 0 1rem">${nice(upTo[last])}</p>
-      <button type="button" class="card lead" data-open="${upTo[last]}">${halves(head(e))}<span class="more">See the bridge and the trap</span></button>
-      ${past.length ? `<section class="sec"><h2>The past week</h2><div class="grid">${past.map((d) => mini(days[d], d, say(d, "short", "short"))).join("")}</div></section>` : ""}
-      ${favs}<dialog aria-label="Expression pair"></dialog>`;
-    const dlg = box.querySelector("dialog");
-    dlg.onclick = (ev) => { if (ev.target === dlg) dlg.close(); };
-    box.querySelectorAll("[data-open]").forEach((b) => b.onclick = () => {
-      const k = b.dataset.open;
-      dlg.innerHTML = `<div class="dtop"><p class="date">${k[0] === "f" ? "A favorite" : nice(k)}</p><button type="button" class="pill">Close</button></div>${whole(pick(k))}<br>`;
-      dlg.querySelector(".pill").onclick = () => dlg.close();
-      dlg.showModal(); dlg.scrollTop = 0;
-    });
-    return;
-  }
 
   let i = last, fav = null;
   const draw = () => {
@@ -61,10 +48,7 @@
     box.innerHTML = `<div class="days"><button type="button" data-go="back" ${i && !fav ? "" : "disabled"}>← Earlier</button>
       <p class="date" aria-live="polite">${fav ? "A favorite" : nice(upTo[i])}</p><button type="button" data-go="next" ${fav || now ? "disabled" : ""}>Later →</button></div>
       ${now ? "" : '<p class="back"><button type="button" class="pill" data-go="today">Back to today</button></p>'}
-      ${kind === "a" ? whole(e) : `<div class="card color">${halves(head(e))}
-        <details><summary>What do they mean?</summary>${halves((l, m) => `<p class="lab ${l}">${m}</p>` + means(e)(l))}</details>
-        <details><summary>What bridges across?</summary>${bridge(e, false)}</details>
-        <details><summary>What trips people up?</summary>${traps(e)}</details></div><p class="lvl lab">Level ${esc(e.cefr)}</p>`}${favs}`;
+      ${whole(e)}${favs}`;
     box.querySelectorAll("[data-go]").forEach((b) => b.onclick = () => {
       const g = b.dataset.go;
       if (g === "today") i = last; else i += g === "next" ? 1 : -1;

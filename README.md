@@ -17,7 +17,7 @@ If an article runs code, render it on your computer first and commit the `_freez
 
 The site rebuilds every night and reads the day's pair from the [Puente-Al-Giorno](https://github.com/joeysprite/Puente-Al-Giorno) schedule. Nothing to do by hand.
 
-To change the favorites at the bottom of that page, edit the entry numbers in `idioms/favorites.json`.
+To change the favorites at the bottom of that page, edit the entry numbers in `idioms/favorites.json`. `idioms/puente.css` is the layout, which follows the Puente emails, and `idioms/puente.js` fills in the pairs. After changing either one, raise the `?v=` number in `idioms/index.qmd` so browsers pick it up.
 
 `idioms/whitepaper.pdf` is a copy of `WHITEPAPER.md` from that repo. It doesn't update by itself.
 
