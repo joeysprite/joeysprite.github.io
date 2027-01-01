@@ -85,7 +85,7 @@ css: influences.css
 <li title="The Racial Contract, Charles W. Mills"><img src="https://covers.openlibrary.org/b/id/564321-L.jpg" width="298" height="475" alt="The Racial Contract, Charles W. Mills" loading="lazy"></li>
 <li title="White Fragility, Robin DiAngelo"><img src="https://covers.openlibrary.org/b/id/8467410-L.jpg" width="333" height="499" alt="White Fragility, Robin DiAngelo" loading="lazy"></li>
 <li title="The Conquistadores and Crypto-Jews of Monterrey, David T. Raphael"><img src="images/conquistadores.jpg" width="480" height="658" alt="The Conquistadores and Crypto-Jews of Monterrey, David T. Raphael" loading="lazy"></li>
-<li><div class="tile t1"><b>Fed Up</b><i>Danielle DiMartino Booth</i></div></li>
+<li title="Fed Up, Danielle DiMartino Booth"><img src="images/fed-up.jpg" width="500" height="500" alt="Fed Up, Danielle DiMartino Booth" loading="lazy"></li>
 <li title="It’s Better to Be Feared, Seth Wickersham"><img src="https://covers.openlibrary.org/b/id/12289786-L.jpg" width="329" height="500" alt="It’s Better to Be Feared, Seth Wickersham" loading="lazy"></li>
 <li title="Republicans and the Black Vote, Michael K. Fauntroy"><img src="https://covers.openlibrary.org/b/id/856238-L.jpg" width="333" height="500" alt="Republicans and the Black Vote, Michael K. Fauntroy" loading="lazy"></li>
 <li title="Thinking in Bets, Annie Duke"><img src="https://covers.openlibrary.org/b/id/8792782-L.jpg" width="333" height="500" alt="Thinking in Bets, Annie Duke" loading="lazy"></li>
