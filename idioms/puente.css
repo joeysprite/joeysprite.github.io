@@ -1,0 +1,79 @@
+/* Un puente al giorno: page concepts, in the project's own colors and type */
+@font-face{font-family:'Newsreader';font-weight:200 800;font-display:swap;src:url('../fonts/newsreader-latin-opsz-normal.woff2') format('woff2')}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:200 800;font-display:swap;src:url('../fonts/newsreader-latin-opsz-italic.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:500;font-display:swap;src:url('../fonts/ibm-plex-mono-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'IBM Plex Sans';font-weight:400;font-display:swap;src:url('../fonts/ibm-plex-sans-latin-400-normal.woff2') format('woff2')}
+body{background:#faf6ee}
+#quarto-content,#quarto-content > main{padding-top:0;margin-top:0;margin-bottom:0}
+.pp{--es:#8c2f39;--it:#3d5a45;--amber:#8a6d2f;--ink:#1c1b1a;--ink2:#4c4a47;--ink3:#605d59;--rule:#e2d9c8;--serif:'Newsreader',Georgia,serif;
+  padding:clamp(1.8rem,4vw,3.4rem) clamp(1rem,4vw,3rem) 3rem;color:var(--ink);font:400 1.05rem/1.55 'IBM Plex Sans',system-ui,sans-serif}
+.pp p{margin:0}
+.pp h1,.pp h2{margin:0;padding:0;border:0;opacity:1;color:var(--ink);font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+.pp h1{padding-top:clamp(1.2rem,3vw,2.6rem);font-size:clamp(2.4rem,5.5vw,4.2rem);text-align:center}
+.pp h2{font-size:clamp(1.6rem,2.6vw,2.1rem)}
+.pp .es{color:var(--es)}.pp .it{color:var(--it)}
+.pp .tag{max-width:33rem;margin:1rem auto 0;text-align:center;color:var(--ink2);text-wrap:balance}
+.pp .lab{font:500 .78rem/1.4 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--ink3)}
+.pp .lab.es{color:var(--es)}.pp .lab.it{color:var(--it)}.pp .lab.am{color:var(--amber)}
+.pp .big{font-family:var(--serif);font-size:clamp(1.5rem,3.7vw,3rem);line-height:1.08;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:break-word}
+.pp .lit{font:italic 400 clamp(1.05rem,1.6vw,1.25rem)/1.35 var(--serif);color:var(--ink3)}
+.pp .ex{font-family:var(--serif);font-size:1.15rem;line-height:1.4}
+.pp .tr{color:var(--ink3);font-size:.97rem}
+.pp .note{font:400 clamp(1.2rem,1.9vw,1.45rem)/1.5 var(--serif)}
+.pp button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.pp button:focus-visible,.pp summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.pp .days{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.6rem;max-width:72rem;margin:clamp(1.6rem,3vw,2.4rem) auto 1rem}
+.pp .days > :last-child{justify-self:end}.pp .days > :first-child{justify-self:start}
+.pp .days button,.pp .pill{white-space:nowrap;min-height:44px;padding:.4rem 1.1rem;border:1px solid var(--rule);border-radius:99px;background:#fff}
+.pp .days button:hover:not(:disabled),.pp .pill:hover{border-color:var(--amber)}
+.pp .days button:disabled{opacity:.4;cursor:default}
+.pp .date{text-align:center;font-family:var(--serif);font-size:1.3rem;line-height:1.25}
+.pp .back{text-align:center;margin-bottom:1rem}
+/* The card: two halves, with the bridge crossing the line between them */
+.pp .card{max-width:72rem;margin:0 auto;background:#fff;border:1px solid var(--rule)}
+.pp .halves{display:grid;grid-template-columns:1fr 1fr}
+.pp .halves > div{min-width:0;display:grid;align-content:start;gap:.65rem;padding:clamp(1.1rem,3.2vw,2.8rem)}
+.pp .halves > div:first-child{text-align:right;border-right:2px solid var(--rule)}
+.pp .ex{margin-top:.5rem}
+.pp .cross{display:grid;justify-items:center;gap:.7rem;padding:clamp(1.4rem,3vw,2.4rem) clamp(1.1rem,4vw,3rem);background:#f6efdf;border-block:1px solid var(--rule)}
+.pp .cross .note{max-width:46rem;text-wrap:pretty}
+.pp .lvl{max-width:72rem;margin:.8rem auto 0;text-align:center}
+/* Small cards */
+.pp .sec{max-width:72rem;margin:clamp(2.4rem,5vw,4rem) auto 0}
+.pp .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:1rem;margin-top:1.1rem}
+.pp .mini{display:grid;align-content:start;gap:.5rem;padding:1.2rem 1.3rem 1.3rem;text-align:left;background:#fff;border:1px solid var(--rule)}
+.pp .mini:hover{border-color:var(--amber)}
+.pp .mini .w{font-family:var(--serif);font-size:1.35rem;line-height:1.18}
+.pp .mini .w + .w{padding-top:.5rem;border-top:1px solid var(--rule)}
+.pp .foot{max-width:44rem;margin:clamp(2.4rem,5vw,4rem) auto 0;text-align:center;font-size:.95rem;color:var(--ink3)}
+.pp .foot p + p{margin-top:.6rem;font-size:.88rem}
+.pp .foot a{color:var(--ink2)}
+/* B: color halves, and the explanation opens a piece at a time */
+.pp .color > .halves > div{align-content:center;min-height:clamp(15rem,34vw,25rem);color:#fff}
+.pp .color > .halves > div:first-child{background:var(--es);border-right:0}
+.pp .color > .halves > div:last-child{background:var(--it)}
+.pp .color > .halves .lab,.pp .color > .halves .lit{color:#fff}
+.pp details{margin:0;padding:0;border-top:1px solid var(--rule)}
+.pp summary{color:var(--ink);opacity:1;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.15rem clamp(1.1rem,3.2vw,2.8rem);cursor:pointer;list-style:none;font-family:var(--serif);font-size:clamp(1.25rem,2vw,1.55rem);line-height:1.25}
+.pp summary::-webkit-details-marker{display:none}
+.pp summary:hover{background:#f6efdf}
+.pp summary::after{content:"+";color:var(--amber);font-size:1.7rem;line-height:1}
+.pp details[open] summary::after{content:"–"}
+.pp details .cross{border-bottom:0}
+/* C: wall of pairs; one opens over the page */
+.pp dialog{width:min(72rem,calc(100% - 1.5rem));max-height:92vh;padding:0;border:0;background:#fff;color:var(--ink)}
+.pp dialog::backdrop{background:rgba(48,51,54,.7)}
+.pp .dtop{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem clamp(1.1rem,3.2vw,2.8rem);border-bottom:1px solid var(--rule)}
+.pp dialog .card{border:0}
+.pp .lead{display:block;width:100%;padding:0;text-align:center}
+.pp .lead:hover{border-color:var(--amber)}
+.pp .lead .halves{text-align:left}
+.pp .more{display:block;padding:0 1rem 1.5rem;text-decoration:underline;text-underline-offset:.2em}
+@media (max-width:600px){.pp .days button{padding:.4rem .8rem}.pp .date{font-size:1.1rem;text-wrap:balance}.pp .ex{font-size:1.05rem}}
+/* Phones: full-width text, Spanish above Italian. The color and lead cards stay side by side. */
+@media (max-width:600px){
+  .pp .card:not(.color):not(.lead) > .halves,.pp details .halves{grid-template-columns:1fr}
+  .pp .card:not(.color):not(.lead) > .halves > div:first-child,.pp details .halves > div:first-child{text-align:left;border-right:0}
+  .pp .card:not(.color):not(.lead) > .halves > div + div,.pp details .halves > div + div{border-top:2px solid var(--rule)}
+  .pp .card:not(.color):not(.lead) .big{font-size:1.9rem}
+}

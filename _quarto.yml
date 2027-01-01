@@ -12,6 +12,8 @@ project:
     - "!causal/**"
   resources:
     - idioms/idioms.js
+    - idioms/puente.js
+    - idioms/puente.css
     - idioms/whitepaper.pdf
     - images/*
     - fonts/*
