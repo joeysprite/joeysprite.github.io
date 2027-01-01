@@ -49,13 +49,20 @@ body{background:#faf6ee}
 .pp .trap .lab{margin-bottom:.35rem;color:var(--ink3)}
 .pp .trap .lab span{display:block;font:400 .97rem/1.4 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:0;text-transform:none}
 .pp .lvl{max-width:66rem;margin:.8rem auto 0;text-align:center}
-/* Small cards */
+/* Favorites: small versions of the day's card. Two across, or one in a narrow window,
+   and each card's text follows that card's own width (cqi), so it scales as the window is resized. */
 .pp .sec{max-width:66rem;margin:clamp(2.4rem,5vw,4rem) auto 0}
-.pp .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13.5rem),1fr));gap:1rem;margin-top:1.1rem}
-.pp .mini{display:grid;align-content:start;gap:.5rem;padding:1.2rem 1.3rem 1.3rem;text-align:left;background:#fff;border:1px solid var(--rule)}
-.pp .mini:hover{border-color:var(--amber)}
-.pp .mini .w{font-family:var(--serif);font-size:1.35rem;line-height:1.18}
-.pp .mini .w + .w{padding-top:.5rem;border-top:1px solid var(--rule)}
+.pp .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,max(19rem,34%)),1fr));gap:clamp(.9rem,2vw,1.4rem);margin-top:1.1rem}
+.pp .mini{container-type:inline-size;display:block;width:100%;padding:0;text-align:left;background:#fff;border:1px solid var(--rule)}
+.pp .mini:hover{border-color:var(--amber);box-shadow:0 0 0 2px var(--amber)}
+.pp .mini .pair{display:grid;grid-template-columns:1fr 1fr;height:100%}
+.pp .mini .half{display:grid;grid-template-rows:auto 1fr;min-width:0}
+.pp .mini .half + .half{border-left:1px solid var(--rule)}
+.pp .mini .bar{padding:.4rem .5rem;font-size:clamp(.78rem,2.8cqi,.92rem)}
+.pp .mini .c{display:grid;align-content:start;gap:.45rem;padding:clamp(.9rem,3.8cqi,1.5rem)}
+.pp .mini .w{font-family:var(--serif);font-size:clamp(1.25rem,5cqi,1.9rem);line-height:1.15;text-wrap:balance;overflow-wrap:break-word}
+.pp .mini .lit{font-size:clamp(1rem,3.3cqi,1.15rem);text-wrap:balance}
+@container (max-width:17rem){.pp .mini .pair{grid-template-columns:1fr}.pp .mini .half + .half{border-left:0}}
 .pp .foot{max-width:44rem;margin:clamp(2.4rem,5vw,4rem) auto 0;text-align:center;font-size:.95rem;color:var(--ink3)}
 .pp .foot p + p{margin-top:.6rem;font-size:.88rem}
 .pp .foot a{color:var(--ink2)}

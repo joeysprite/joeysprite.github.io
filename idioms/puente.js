@@ -37,7 +37,8 @@
       ${trap("es", "ES → IT", "Spanish speakers in Italian", e.es_to_it)}
       ${trap("it", "IT → ES", "Italian speakers in Spanish", e.it_to_es)}</div></section>
   </div><p class="lvl lab">Level ${esc(e.cefr)}</p>`;
-  const mini = (e, key, top = "") => `<button type="button" class="mini" data-open="${key}">${top ? `<span class="lab">${top}</span>` : ""}<span class="w es" lang="es">${esc(e.es.text)}</span><span class="w it" lang="it">${esc(e.it.text)}</span></button>`;
+  const mini = (e, key) => `<button type="button" class="mini" data-open="${key}"><span class="pair">${L.map(([l, name]) =>
+    `<span class="half"><span class="bar ${l}" lang="${l}">${name}</span><span class="c"><span class="w ${l}" lang="${l}">${esc(e[l].text)}</span><span class="lit">“${esc(e[l].literal)}”</span></span></span>`).join("")}</span></button>`;
   const favs = favorites?.length ? `<section class="sec"><h2>Favorites</h2><div class="grid">${favorites.map((f, i) => mini(f, "f" + i)).join("")}</div></section>` : "";
   const pick = (k) => k[0] === "f" ? favorites[+k.slice(1)] : days[k];
 

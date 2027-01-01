@@ -4,7 +4,7 @@ description: "One expression pair per day. What bridges across, and what trips u
 page-layout: custom
 toc: false
 include-in-header:
-  text: '<link rel="stylesheet" href="puente.css?v=3">'
+  text: '<link rel="stylesheet" href="puente.css?v=4">'
 ---
 
 ```{=html}
@@ -16,5 +16,5 @@ include-in-header:
 <div class="foot"><p>Entries are drafted with AI help. Native speakers approve the expressions in each language, and I edit the notes on how they connect. The <a href="https://github.com/joeysprite/Puente-Al-Giorno">project code</a> is public.</p>
 <p><a href="whitepaper.pdf">Whitepaper: how the entries are made and checked (PDF, July 2026)</a></p></div>
 </div>
-<script src="puente.js?v=3" defer></script>
+<script src="puente.js?v=4" defer></script>
 ```
