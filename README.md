@@ -25,7 +25,7 @@ To change the favorites at the bottom of that page, edit the entry numbers in `i
 
 Edit `influences.qmd` to change books or podcasts; `influences.css` holds the layout.
 
-Book quotes go in `book-quotes.json`, inside the square brackets after the book's name. A book can have several, separated by commas: `[{"quote": "First quote.", "page": "12"}, {"quote": "Second quote.", "page": "Chapter 9"}]`. Nothing shows on the site until the first quote is in; after that, clicking a book with a quote opens it on a computer, and tapping any book on a phone shows its details. Add `?preview` to the page address to try it with sample text. A book's name there must match its `title` in `influences.qmd`.
+Book quotes go in `book-quotes.json`, inside the square brackets after the book's name. A book can have several, separated by commas: `[{"quote": "First quote.", "page": "12", "impact": "How it has impacted me."}, {"quote": "Second quote.", "page": "Chapter 9", "impact": "..."}]`. The quote goes on the left page and `impact` on the right; `impact` can be left out. Nothing shows on the site until the first quote is in; after that, clicking a book with a quote opens it on a computer, and tapping any book on a phone shows its details. Add `?preview` to the page address to try it with sample text. A book's name there must match its `title` in `influences.qmd`.
 
 ## Landing page
 
